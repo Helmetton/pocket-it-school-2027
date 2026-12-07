@@ -1,0 +1,150 @@
+[
+  {
+    "id": "I0002",
+    "inputs": "E00027, E00028, E00029; усі категорії; мета saving",
+    "expected": {
+      "amount": 7155,
+      "reasons": [],
+      "ai": true
+    },
+    "actual": {
+      "amount": 7155,
+      "reasons": [],
+      "ai": true
+    },
+    "result": "pass"
+  },
+  {
+    "id": "I0005",
+    "inputs": "E00075, E00076; сигнали E00077, E00081; пізні E00078, E00079 та дубль E00080 відсутні у snapshot",
+    "expected": {
+      "amount": null,
+      "reasons": [
+        "sync_gap"
+      ],
+      "ai": false
+    },
+    "actual": {
+      "amount": null,
+      "reasons": [
+        "sync_gap"
+      ],
+      "ai": false
+    },
+    "result": "pass"
+  },
+  {
+    "id": "I0013",
+    "inputs": "E00148 та E00150: збіг магазину, суми й дати",
+    "expected": {
+      "amount": null,
+      "reasons": [
+        "possible_duplicate"
+      ],
+      "ai": false
+    },
+    "actual": {
+      "amount": null,
+      "reasons": [
+        "possible_duplicate"
+      ],
+      "ai": false
+    },
+    "result": "pass"
+  },
+  {
+    "id": "I0077",
+    "inputs": "E01072 змінює E01067 на Shopping, разом з E01069",
+    "expected": {
+      "amount": 11361,
+      "reasons": [],
+      "ai": true
+    },
+    "actual": {
+      "amount": 11361,
+      "reasons": [],
+      "ai": true
+    },
+    "result": "pass"
+  },
+  {
+    "id": "I0004",
+    "inputs": "Bills, лише E00051; історичне твердження $41,47",
+    "expected": {
+      "amount": 3190,
+      "reasons": [],
+      "ai": true
+    },
+    "actual": {
+      "amount": 3190,
+      "reasons": [],
+      "ai": true
+    },
+    "result": "pass"
+  },
+  {
+    "id": "I0002",
+    "inputs": "unsupported response",
+    "expected": {
+      "state": "invalid_model_template",
+      "amount": 7155
+    },
+    "actual": {
+      "state": "invalid_model_template",
+      "amount": 7155
+    },
+    "result": "pass"
+  },
+  {
+    "id": "I0002",
+    "inputs": "unexpected field",
+    "expected": {
+      "state": "invalid_model_template",
+      "amount": 7155
+    },
+    "actual": {
+      "state": "invalid_model_template",
+      "amount": 7155
+    },
+    "result": "pass"
+  },
+  {
+    "id": "I0002",
+    "inputs": "transport failure",
+    "expected": {
+      "state": "invalid_model_template",
+      "amount": 7155
+    },
+    "actual": {
+      "state": "invalid_model_template",
+      "amount": 7155
+    },
+    "result": "pass"
+  },
+  {
+    "id": "I0002",
+    "inputs": "quota",
+    "expected": {
+      "state": "quota_template",
+      "amount": 7155
+    },
+    "actual": {
+      "state": "quota_template",
+      "amount": 7155
+    },
+    "result": "pass"
+  },
+  {
+    "id": "I0002",
+    "inputs": "missing production sync status",
+    "expected": {
+      "state": "skipped_quality",
+      "amount": null
+    },
+    "actual": {
+      "state": "skipped_quality",
+      "amount": null
+    },
+    "result": "pass"
+  }
+]

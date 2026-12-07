@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Відповіді, демо та розрахунки кейсу Pocket IT School 2027.">
+  <title>Pocket IT School 2027 — здача кейсу</title>
+  <style>
+    :root{color-scheme:light;--ink:#191f27;--link:#174f79;--rule:#c7d0d7;--paper:#f7f9fa}
+    *{box-sizing:border-box}
+    body{margin:0;color:var(--ink);background:var(--paper);font:1.0625rem/1.56 Georgia,"Times New Roman",serif}
+    main{width:min(calc(100% - 2rem),57rem);margin:3rem auto}
+    header{padding-bottom:1.25rem;border-bottom:1px solid var(--rule)}
+    h1,h2,h3,p{margin:0}
+    h1{font-size:clamp(1.9rem,5vw,3rem);line-height:1.1}
+    h2{font-size:1.45rem;margin:1.5rem 0 .55rem}
+    h3{font-size:1.06rem}
+    header p{margin:.7rem 0}
+    a{color:var(--link);text-underline-offset:.2em}
+    a:focus-visible{outline:2px solid var(--link);outline-offset:4px}
+    nav{display:flex;flex-wrap:wrap;gap:.45rem 1.2rem;padding:.35rem 0}
+    .answer{display:grid;grid-template-columns:minmax(10rem,1fr) 2.4fr;gap:1rem;padding:.7rem 0;border-top:1px solid var(--rule)}
+    footer{margin-top:1.55rem;border-top:1px solid var(--rule);padding-top:.65rem}
+    @media(max-width:580px){main{margin:1.6rem auto}.answer{grid-template-columns:1fr;gap:.15rem}}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Pocket IT School 2027</h1>
+      <p>Аналіз продовження підписки, перевірка даних про витрати й економіка нової картки.</p>
+      <nav aria-label="Матеріали кейсу">
+        <a href="demo/">Відкрити демо</a>
+        <a href="downloads/pocket-submission.xlsx">Таблиця для здачі</a>
+        <a href="downloads/pocket-report.pdf">Звіт PDF</a>
+        <a href="downloads/pocket-unit-economics.xlsx">Економіка Excel</a>
+      </nav>
+    </header>
+    <section aria-labelledby="task1">
+      <h2 id="task1">Task 1. Аналіз і продукт</h2>
+      <div class="answer"><h3>Відкриття інсайтів і продовження</h3><p>Недостатньо даних для причинного висновку. За весь місяць продовжили 147/194 (75,77%) тих, хто відкривав Insights, і 105/161 (65,22%) решти. Різниця +10,56 п.п. (95% ДІ +1,06…+19,96). За спільні перші 7 днів різниця −4,48 п.п. (95% ДІ −18,17…+7,48). З двома відкриттями продовжили 80,3%, з трьома — 76,5%. Самовідбір і різний час для відкриття могли вплинути на оцінку.</p></div>
+<div class="answer"><h3>Проблема обліку</h3><p>Пріоритетна проблема для перевірки — ненадійний облік витрат. Серед платних із банком за наявності ознаки проблеми в перші 7 днів продовжили 34/64 (53,1%), без зафіксованої ознаки — 161/218 (73,9%). Пропущені або задвоєні витрати, хибні категорії, банк чи баланс назвали 28 із 82 тих, хто скасував підписку. Частину ознак визначено ретроспективно.</p></div>
+<div class="answer"><h3>Перевірений AI Insight</h3><p>Перевірений AI Insight для нових платних із підключеним банком. При відкритті інсайту Pocket перевіряє свіжість імпорту, шукає можливі дублікати й ураховує відомі виправлення категорій та сам рахує витрати за 14 днів. Якщо дані придатні, Lite обирає доречний наступний крок із дозволеного списку з огляду на мету користувача. Якщо є ознаки неповноти, картка приховує суму й пропонує перевірити синхронізацію або записи. Це пріоритет, бо облік є основою порад, а серед 342 наявних інсайтів 14 сум розійшлися навіть із доступними на дату генерації записами. Спрацьовує у звичному сценарії відкриття, без щоденних повідомлень.</p></div>
+<div class="answer"><h3>Ризик для користувача</h3><p>Ризик — людина змінить бюджет через неповну або задвоєну суму. Суму показує код лише після перевірок. За невідомого статусу банку чи підозри на дублікат картка приховує підсумок і пояснює, що перевірити. Дублікати потребують підтвердження, а за збою Lite показуємо резервний шаблон.</p></div>
+<div class="answer"><h3>Як виміряти ефект</h3><p>При першій оплаті випадково розподілю нових платних із банком 1:1: поточні або перевірені Insights. ITT — перше успішне продовження на D30 серед усіх розподілених. Для +5 п.п. потрібно 2 550 учасників (α 5%, потужність 80%). Guardrails: помилки в сумах, приховані суми, скарги, скасування, p95 затримки й AI-бюджет. Перевірю розподіл 50:50. Аналіз після дозрівання вибірки.</p></div>
+    </section>
+    <section aria-labelledby="task2">
+      <h2 id="task2">Task 2. Демо й витрати</h2>
+      <div class="answer"><h3>Інтерактивне демо</h3><p><a href="demo/">Інтерактивне демо з прикладами</a></p></div>
+<div class="answer"><h3>Формульний розрахунок витрат</h3><p><a href="downloads/pocket-unit-economics.xlsx">Розрахунок юніт-економіки у форматі Excel</a></p></div>
+<div class="answer"><h3>Бюджет і окупність</h3><p>Lite: +$0,000302 на платного/міс., +$1,58 на 5 223, 7,10% AI-бюджету разом із поточним AI. Окупність токенів +0,00475 п.п. серед нових платних із банком. Coach Lite/Pro: +$0,153/$1,35 на платного/міс., 25,08%/166,05% бюджету, +1,99/+20,96 п.п. серед усіх нових платних.</p></div>
+<div class="answer"><h3>Використання ШІ</h3><p>Мої рішення — зробити надійність даних пріоритетом і обрати «Перевірений AI Insight». Codex і агенти data_qa, statistician та reviewer перевірили дані, розрахували retention і A/B та незалежно звірили ключові цифри з книгою. На контрольних точках розібрали різницю часток і знаменник ITT. Для прототипу звірено приклади Pocket і перевірено резервну поведінку. Lite у демо імітується. Економіку звірено з параметрами Task 2 і окремим розрахунком.</p></div>
+<div class="answer"><h3>Звіт у PDF</h3><p><a href="downloads/pocket-report.pdf">Звіт за Task 1 і Task 2 у форматі PDF</a></p></div>
+    </section>
+    <footer><p>Джерело даних і цін: офіційна синтетична таблиця кейсу Pocket.</p></footer>
+  </main>
+</body>
+</html>

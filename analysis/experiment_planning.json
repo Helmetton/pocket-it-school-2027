@@ -1,0 +1,20 @@
+{
+  "paid": 355,
+  "bank_paid": 282,
+  "bank_paid_renewed": 195,
+  "observed_bank_baseline": 0.6914893617021277,
+  "bank_paid_openers": 173,
+  "bank_paid_total_opens": 311,
+  "bank_paid_opens_after_two_per_person_cap": 256,
+  "two_sided_alpha": 0.05,
+  "equal_allocation": true,
+  "power": 0.8,
+  "total_n_by_mde_pp": {
+    "2": 16434,
+    "3": 7232,
+    "4": 4026,
+    "5": 2550,
+    "6": 1752,
+    "8": 962
+  }
+}

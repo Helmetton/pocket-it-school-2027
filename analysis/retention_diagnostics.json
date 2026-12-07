@@ -1,0 +1,2256 @@
+{
+  "outcomes": {
+    "n": 355,
+    "paid": 252,
+    "cancelled": 82,
+    "failed": 21,
+    "renewal_pct": 70.9859
+  },
+  "all": {
+    "paid_window": {
+      "population": {
+        "n": 355,
+        "paid": 252,
+        "cancelled": 82,
+        "failed": 21,
+        "renewal_pct": 70.9859
+      },
+      "comparisons": {
+        "paid_window_sync_failed": {
+          "yes": {
+            "n": 80,
+            "paid": 40,
+            "cancelled": 32,
+            "failed": 8,
+            "renewal_pct": 50.0
+          },
+          "no": {
+            "n": 275,
+            "paid": 212,
+            "cancelled": 50,
+            "failed": 13,
+            "renewal_pct": 77.0909
+          },
+          "difference_pp": -27.09
+        },
+        "paid_window_duplicate_transaction": {
+          "yes": {
+            "n": 49,
+            "paid": 23,
+            "cancelled": 24,
+            "failed": 2,
+            "renewal_pct": 46.9388
+          },
+          "no": {
+            "n": 306,
+            "paid": 229,
+            "cancelled": 58,
+            "failed": 19,
+            "renewal_pct": 74.8366
+          },
+          "difference_pp": -27.9
+        },
+        "paid_window_category_corrected": {
+          "yes": {
+            "n": 90,
+            "paid": 50,
+            "cancelled": 30,
+            "failed": 10,
+            "renewal_pct": 55.5556
+          },
+          "no": {
+            "n": 265,
+            "paid": 202,
+            "cancelled": 52,
+            "failed": 11,
+            "renewal_pct": 76.2264
+          },
+          "difference_pp": -20.67
+        },
+        "paid_window_import_delay_3d": {
+          "yes": {
+            "n": 74,
+            "paid": 38,
+            "cancelled": 29,
+            "failed": 7,
+            "renewal_pct": 51.3514
+          },
+          "no": {
+            "n": 281,
+            "paid": 214,
+            "cancelled": 53,
+            "failed": 14,
+            "renewal_pct": 76.1566
+          },
+          "difference_pp": -24.81
+        },
+        "paid_window_any_quality": {
+          "yes": {
+            "n": 175,
+            "paid": 99,
+            "cancelled": 59,
+            "failed": 17,
+            "renewal_pct": 56.5714
+          },
+          "no": {
+            "n": 180,
+            "paid": 153,
+            "cancelled": 23,
+            "failed": 4,
+            "renewal_pct": 85.0
+          },
+          "difference_pp": -28.43
+        },
+        "paid_window_support_ticket": {
+          "yes": {
+            "n": 74,
+            "paid": 39,
+            "cancelled": 29,
+            "failed": 6,
+            "renewal_pct": 52.7027
+          },
+          "no": {
+            "n": 281,
+            "paid": 213,
+            "cancelled": 53,
+            "failed": 15,
+            "renewal_pct": 75.8007
+          },
+          "difference_pp": -23.1
+        },
+        "paid_window_Bank synchronization issue": {
+          "yes": {
+            "n": 37,
+            "paid": 19,
+            "cancelled": 14,
+            "failed": 4,
+            "renewal_pct": 51.3514
+          },
+          "no": {
+            "n": 318,
+            "paid": 233,
+            "cancelled": 68,
+            "failed": 17,
+            "renewal_pct": 73.2704
+          },
+          "difference_pp": -21.92
+        },
+        "paid_window_Duplicate charge shown": {
+          "yes": {
+            "n": 18,
+            "paid": 8,
+            "cancelled": 9,
+            "failed": 1,
+            "renewal_pct": 44.4444
+          },
+          "no": {
+            "n": 337,
+            "paid": 244,
+            "cancelled": 73,
+            "failed": 20,
+            "renewal_pct": 72.4036
+          },
+          "difference_pp": -27.96
+        },
+        "paid_window_Wrong spending category": {
+          "yes": {
+            "n": 12,
+            "paid": 4,
+            "cancelled": 7,
+            "failed": 1,
+            "renewal_pct": 33.3333
+          },
+          "no": {
+            "n": 343,
+            "paid": 248,
+            "cancelled": 75,
+            "failed": 20,
+            "renewal_pct": 72.3032
+          },
+          "difference_pp": -38.97
+        },
+        "paid_window_Insight shows wrong amount": {
+          "yes": {
+            "n": 15,
+            "paid": 8,
+            "cancelled": 6,
+            "failed": 1,
+            "renewal_pct": 53.3333
+          },
+          "no": {
+            "n": 340,
+            "paid": 244,
+            "cancelled": 76,
+            "failed": 20,
+            "renewal_pct": 71.7647
+          },
+          "difference_pp": -18.43
+        }
+      }
+    },
+    "pre_stop": {
+      "population": {
+        "n": 355,
+        "paid": 252,
+        "cancelled": 82,
+        "failed": 21,
+        "renewal_pct": 70.9859
+      },
+      "comparisons": {
+        "pre_stop_sync_failed": {
+          "yes": {
+            "n": 74,
+            "paid": 40,
+            "cancelled": 26,
+            "failed": 8,
+            "renewal_pct": 54.0541
+          },
+          "no": {
+            "n": 281,
+            "paid": 212,
+            "cancelled": 56,
+            "failed": 13,
+            "renewal_pct": 75.4448
+          },
+          "difference_pp": -21.39
+        },
+        "pre_stop_duplicate_transaction": {
+          "yes": {
+            "n": 40,
+            "paid": 23,
+            "cancelled": 15,
+            "failed": 2,
+            "renewal_pct": 57.5
+          },
+          "no": {
+            "n": 315,
+            "paid": 229,
+            "cancelled": 67,
+            "failed": 19,
+            "renewal_pct": 72.6984
+          },
+          "difference_pp": -15.2
+        },
+        "pre_stop_category_corrected": {
+          "yes": {
+            "n": 89,
+            "paid": 50,
+            "cancelled": 29,
+            "failed": 10,
+            "renewal_pct": 56.1798
+          },
+          "no": {
+            "n": 266,
+            "paid": 202,
+            "cancelled": 53,
+            "failed": 11,
+            "renewal_pct": 75.9398
+          },
+          "difference_pp": -19.76
+        },
+        "pre_stop_import_delay_3d": {
+          "yes": {
+            "n": 60,
+            "paid": 38,
+            "cancelled": 15,
+            "failed": 7,
+            "renewal_pct": 63.3333
+          },
+          "no": {
+            "n": 295,
+            "paid": 214,
+            "cancelled": 67,
+            "failed": 14,
+            "renewal_pct": 72.5424
+          },
+          "difference_pp": -9.21
+        },
+        "pre_stop_any_quality": {
+          "yes": {
+            "n": 167,
+            "paid": 99,
+            "cancelled": 51,
+            "failed": 17,
+            "renewal_pct": 59.2814
+          },
+          "no": {
+            "n": 188,
+            "paid": 153,
+            "cancelled": 31,
+            "failed": 4,
+            "renewal_pct": 81.383
+          },
+          "difference_pp": -22.1
+        },
+        "pre_stop_support_ticket": {
+          "yes": {
+            "n": 67,
+            "paid": 39,
+            "cancelled": 22,
+            "failed": 6,
+            "renewal_pct": 58.209
+          },
+          "no": {
+            "n": 288,
+            "paid": 213,
+            "cancelled": 60,
+            "failed": 15,
+            "renewal_pct": 73.9583
+          },
+          "difference_pp": -15.75
+        },
+        "pre_stop_Bank synchronization issue": {
+          "yes": {
+            "n": 31,
+            "paid": 19,
+            "cancelled": 8,
+            "failed": 4,
+            "renewal_pct": 61.2903
+          },
+          "no": {
+            "n": 324,
+            "paid": 233,
+            "cancelled": 74,
+            "failed": 17,
+            "renewal_pct": 71.9136
+          },
+          "difference_pp": -10.62
+        },
+        "pre_stop_Duplicate charge shown": {
+          "yes": {
+            "n": 15,
+            "paid": 8,
+            "cancelled": 6,
+            "failed": 1,
+            "renewal_pct": 53.3333
+          },
+          "no": {
+            "n": 340,
+            "paid": 244,
+            "cancelled": 76,
+            "failed": 20,
+            "renewal_pct": 71.7647
+          },
+          "difference_pp": -18.43
+        },
+        "pre_stop_Wrong spending category": {
+          "yes": {
+            "n": 11,
+            "paid": 4,
+            "cancelled": 6,
+            "failed": 1,
+            "renewal_pct": 36.3636
+          },
+          "no": {
+            "n": 344,
+            "paid": 248,
+            "cancelled": 76,
+            "failed": 20,
+            "renewal_pct": 72.093
+          },
+          "difference_pp": -35.73
+        },
+        "pre_stop_Insight shows wrong amount": {
+          "yes": {
+            "n": 15,
+            "paid": 8,
+            "cancelled": 6,
+            "failed": 1,
+            "renewal_pct": 53.3333
+          },
+          "no": {
+            "n": 340,
+            "paid": 244,
+            "cancelled": 76,
+            "failed": 20,
+            "renewal_pct": 71.7647
+          },
+          "difference_pp": -18.43
+        }
+      }
+    },
+    "first7": {
+      "population": {
+        "n": 355,
+        "paid": 252,
+        "cancelled": 82,
+        "failed": 21,
+        "renewal_pct": 70.9859
+      },
+      "comparisons": {
+        "first7_sync_failed": {
+          "yes": {
+            "n": 28,
+            "paid": 19,
+            "cancelled": 6,
+            "failed": 3,
+            "renewal_pct": 67.8571
+          },
+          "no": {
+            "n": 327,
+            "paid": 233,
+            "cancelled": 76,
+            "failed": 18,
+            "renewal_pct": 71.2538
+          },
+          "difference_pp": -3.4
+        },
+        "first7_duplicate_transaction": {
+          "yes": {
+            "n": 11,
+            "paid": 5,
+            "cancelled": 5,
+            "failed": 1,
+            "renewal_pct": 45.4545
+          },
+          "no": {
+            "n": 344,
+            "paid": 247,
+            "cancelled": 77,
+            "failed": 20,
+            "renewal_pct": 71.8023
+          },
+          "difference_pp": -26.35
+        },
+        "first7_category_corrected": {
+          "yes": {
+            "n": 38,
+            "paid": 18,
+            "cancelled": 17,
+            "failed": 3,
+            "renewal_pct": 47.3684
+          },
+          "no": {
+            "n": 317,
+            "paid": 234,
+            "cancelled": 65,
+            "failed": 18,
+            "renewal_pct": 73.817
+          },
+          "difference_pp": -26.45
+        },
+        "first7_import_delay_3d": {
+          "yes": {
+            "n": 5,
+            "paid": 4,
+            "cancelled": 1,
+            "failed": 0,
+            "renewal_pct": 80.0
+          },
+          "no": {
+            "n": 350,
+            "paid": 248,
+            "cancelled": 81,
+            "failed": 21,
+            "renewal_pct": 70.8571
+          },
+          "difference_pp": 9.14
+        },
+        "first7_any_quality": {
+          "yes": {
+            "n": 71,
+            "paid": 40,
+            "cancelled": 24,
+            "failed": 7,
+            "renewal_pct": 56.338
+          },
+          "no": {
+            "n": 284,
+            "paid": 212,
+            "cancelled": 58,
+            "failed": 14,
+            "renewal_pct": 74.6479
+          },
+          "difference_pp": -18.31
+        },
+        "first7_support_ticket": {
+          "yes": {
+            "n": 22,
+            "paid": 11,
+            "cancelled": 7,
+            "failed": 4,
+            "renewal_pct": 50.0
+          },
+          "no": {
+            "n": 333,
+            "paid": 241,
+            "cancelled": 75,
+            "failed": 17,
+            "renewal_pct": 72.3724
+          },
+          "difference_pp": -22.37
+        },
+        "first7_Bank synchronization issue": {
+          "yes": {
+            "n": 10,
+            "paid": 8,
+            "cancelled": 0,
+            "failed": 2,
+            "renewal_pct": 80.0
+          },
+          "no": {
+            "n": 345,
+            "paid": 244,
+            "cancelled": 82,
+            "failed": 19,
+            "renewal_pct": 70.7246
+          },
+          "difference_pp": 9.28
+        },
+        "first7_Duplicate charge shown": {
+          "yes": {
+            "n": 5,
+            "paid": 1,
+            "cancelled": 3,
+            "failed": 1,
+            "renewal_pct": 20.0
+          },
+          "no": {
+            "n": 350,
+            "paid": 251,
+            "cancelled": 79,
+            "failed": 20,
+            "renewal_pct": 71.7143
+          },
+          "difference_pp": -51.71
+        },
+        "first7_Wrong spending category": {
+          "yes": {
+            "n": 4,
+            "paid": 0,
+            "cancelled": 3,
+            "failed": 1,
+            "renewal_pct": 0.0
+          },
+          "no": {
+            "n": 351,
+            "paid": 252,
+            "cancelled": 79,
+            "failed": 20,
+            "renewal_pct": 71.7949
+          },
+          "difference_pp": -71.79
+        },
+        "first7_Insight shows wrong amount": {
+          "yes": {
+            "n": 3,
+            "paid": 2,
+            "cancelled": 1,
+            "failed": 0,
+            "renewal_pct": 66.6667
+          },
+          "no": {
+            "n": 352,
+            "paid": 250,
+            "cancelled": 81,
+            "failed": 21,
+            "renewal_pct": 71.0227
+          },
+          "difference_pp": -4.36
+        }
+      }
+    },
+    "trial": {
+      "population": {
+        "n": 355,
+        "paid": 252,
+        "cancelled": 82,
+        "failed": 21,
+        "renewal_pct": 70.9859
+      },
+      "comparisons": {
+        "trial_sync_failed": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 355,
+            "paid": 252,
+            "cancelled": 82,
+            "failed": 21,
+            "renewal_pct": 70.9859
+          },
+          "difference_pp": null
+        },
+        "trial_duplicate_transaction": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 355,
+            "paid": 252,
+            "cancelled": 82,
+            "failed": 21,
+            "renewal_pct": 70.9859
+          },
+          "difference_pp": null
+        },
+        "trial_category_corrected": {
+          "yes": {
+            "n": 26,
+            "paid": 13,
+            "cancelled": 11,
+            "failed": 2,
+            "renewal_pct": 50.0
+          },
+          "no": {
+            "n": 329,
+            "paid": 239,
+            "cancelled": 71,
+            "failed": 19,
+            "renewal_pct": 72.6444
+          },
+          "difference_pp": -22.64
+        },
+        "trial_import_delay_3d": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 355,
+            "paid": 252,
+            "cancelled": 82,
+            "failed": 21,
+            "renewal_pct": 70.9859
+          },
+          "difference_pp": null
+        },
+        "trial_any_quality": {
+          "yes": {
+            "n": 26,
+            "paid": 13,
+            "cancelled": 11,
+            "failed": 2,
+            "renewal_pct": 50.0
+          },
+          "no": {
+            "n": 329,
+            "paid": 239,
+            "cancelled": 71,
+            "failed": 19,
+            "renewal_pct": 72.6444
+          },
+          "difference_pp": -22.64
+        },
+        "trial_support_ticket": {
+          "yes": {
+            "n": 4,
+            "paid": 3,
+            "cancelled": 1,
+            "failed": 0,
+            "renewal_pct": 75.0
+          },
+          "no": {
+            "n": 351,
+            "paid": 249,
+            "cancelled": 81,
+            "failed": 21,
+            "renewal_pct": 70.9402
+          },
+          "difference_pp": 4.06
+        },
+        "trial_Bank synchronization issue": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 355,
+            "paid": 252,
+            "cancelled": 82,
+            "failed": 21,
+            "renewal_pct": 70.9859
+          },
+          "difference_pp": null
+        },
+        "trial_Duplicate charge shown": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 355,
+            "paid": 252,
+            "cancelled": 82,
+            "failed": 21,
+            "renewal_pct": 70.9859
+          },
+          "difference_pp": null
+        },
+        "trial_Wrong spending category": {
+          "yes": {
+            "n": 4,
+            "paid": 3,
+            "cancelled": 1,
+            "failed": 0,
+            "renewal_pct": 75.0
+          },
+          "no": {
+            "n": 351,
+            "paid": 249,
+            "cancelled": 81,
+            "failed": 21,
+            "renewal_pct": 70.9402
+          },
+          "difference_pp": 4.06
+        },
+        "trial_Insight shows wrong amount": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 355,
+            "paid": 252,
+            "cancelled": 82,
+            "failed": 21,
+            "renewal_pct": 70.9859
+          },
+          "difference_pp": null
+        }
+      }
+    }
+  },
+  "connected": {
+    "paid_window": {
+      "population": {
+        "n": 282,
+        "paid": 195,
+        "cancelled": 68,
+        "failed": 19,
+        "renewal_pct": 69.1489
+      },
+      "comparisons": {
+        "paid_window_sync_failed": {
+          "yes": {
+            "n": 80,
+            "paid": 40,
+            "cancelled": 32,
+            "failed": 8,
+            "renewal_pct": 50.0
+          },
+          "no": {
+            "n": 202,
+            "paid": 155,
+            "cancelled": 36,
+            "failed": 11,
+            "renewal_pct": 76.7327
+          },
+          "difference_pp": -26.73
+        },
+        "paid_window_duplicate_transaction": {
+          "yes": {
+            "n": 47,
+            "paid": 21,
+            "cancelled": 24,
+            "failed": 2,
+            "renewal_pct": 44.6809
+          },
+          "no": {
+            "n": 235,
+            "paid": 174,
+            "cancelled": 44,
+            "failed": 17,
+            "renewal_pct": 74.0426
+          },
+          "difference_pp": -29.36
+        },
+        "paid_window_category_corrected": {
+          "yes": {
+            "n": 75,
+            "paid": 40,
+            "cancelled": 27,
+            "failed": 8,
+            "renewal_pct": 53.3333
+          },
+          "no": {
+            "n": 207,
+            "paid": 155,
+            "cancelled": 41,
+            "failed": 11,
+            "renewal_pct": 74.8792
+          },
+          "difference_pp": -21.55
+        },
+        "paid_window_import_delay_3d": {
+          "yes": {
+            "n": 74,
+            "paid": 38,
+            "cancelled": 29,
+            "failed": 7,
+            "renewal_pct": 51.3514
+          },
+          "no": {
+            "n": 208,
+            "paid": 157,
+            "cancelled": 39,
+            "failed": 12,
+            "renewal_pct": 75.4808
+          },
+          "difference_pp": -24.13
+        },
+        "paid_window_any_quality": {
+          "yes": {
+            "n": 160,
+            "paid": 89,
+            "cancelled": 56,
+            "failed": 15,
+            "renewal_pct": 55.625
+          },
+          "no": {
+            "n": 122,
+            "paid": 106,
+            "cancelled": 12,
+            "failed": 4,
+            "renewal_pct": 86.8852
+          },
+          "difference_pp": -31.26
+        },
+        "paid_window_support_ticket": {
+          "yes": {
+            "n": 72,
+            "paid": 37,
+            "cancelled": 29,
+            "failed": 6,
+            "renewal_pct": 51.3889
+          },
+          "no": {
+            "n": 210,
+            "paid": 158,
+            "cancelled": 39,
+            "failed": 13,
+            "renewal_pct": 75.2381
+          },
+          "difference_pp": -23.85
+        },
+        "paid_window_Bank synchronization issue": {
+          "yes": {
+            "n": 37,
+            "paid": 19,
+            "cancelled": 14,
+            "failed": 4,
+            "renewal_pct": 51.3514
+          },
+          "no": {
+            "n": 245,
+            "paid": 176,
+            "cancelled": 54,
+            "failed": 15,
+            "renewal_pct": 71.8367
+          },
+          "difference_pp": -20.49
+        },
+        "paid_window_Duplicate charge shown": {
+          "yes": {
+            "n": 17,
+            "paid": 7,
+            "cancelled": 9,
+            "failed": 1,
+            "renewal_pct": 41.1765
+          },
+          "no": {
+            "n": 265,
+            "paid": 188,
+            "cancelled": 59,
+            "failed": 18,
+            "renewal_pct": 70.9434
+          },
+          "difference_pp": -29.77
+        },
+        "paid_window_Wrong spending category": {
+          "yes": {
+            "n": 12,
+            "paid": 4,
+            "cancelled": 7,
+            "failed": 1,
+            "renewal_pct": 33.3333
+          },
+          "no": {
+            "n": 270,
+            "paid": 191,
+            "cancelled": 61,
+            "failed": 18,
+            "renewal_pct": 70.7407
+          },
+          "difference_pp": -37.41
+        },
+        "paid_window_Insight shows wrong amount": {
+          "yes": {
+            "n": 14,
+            "paid": 7,
+            "cancelled": 6,
+            "failed": 1,
+            "renewal_pct": 50.0
+          },
+          "no": {
+            "n": 268,
+            "paid": 188,
+            "cancelled": 62,
+            "failed": 18,
+            "renewal_pct": 70.1493
+          },
+          "difference_pp": -20.15
+        }
+      }
+    },
+    "pre_stop": {
+      "population": {
+        "n": 282,
+        "paid": 195,
+        "cancelled": 68,
+        "failed": 19,
+        "renewal_pct": 69.1489
+      },
+      "comparisons": {
+        "pre_stop_sync_failed": {
+          "yes": {
+            "n": 74,
+            "paid": 40,
+            "cancelled": 26,
+            "failed": 8,
+            "renewal_pct": 54.0541
+          },
+          "no": {
+            "n": 208,
+            "paid": 155,
+            "cancelled": 42,
+            "failed": 11,
+            "renewal_pct": 74.5192
+          },
+          "difference_pp": -20.47
+        },
+        "pre_stop_duplicate_transaction": {
+          "yes": {
+            "n": 38,
+            "paid": 21,
+            "cancelled": 15,
+            "failed": 2,
+            "renewal_pct": 55.2632
+          },
+          "no": {
+            "n": 244,
+            "paid": 174,
+            "cancelled": 53,
+            "failed": 17,
+            "renewal_pct": 71.3115
+          },
+          "difference_pp": -16.05
+        },
+        "pre_stop_category_corrected": {
+          "yes": {
+            "n": 74,
+            "paid": 40,
+            "cancelled": 26,
+            "failed": 8,
+            "renewal_pct": 54.0541
+          },
+          "no": {
+            "n": 208,
+            "paid": 155,
+            "cancelled": 42,
+            "failed": 11,
+            "renewal_pct": 74.5192
+          },
+          "difference_pp": -20.47
+        },
+        "pre_stop_import_delay_3d": {
+          "yes": {
+            "n": 60,
+            "paid": 38,
+            "cancelled": 15,
+            "failed": 7,
+            "renewal_pct": 63.3333
+          },
+          "no": {
+            "n": 222,
+            "paid": 157,
+            "cancelled": 53,
+            "failed": 12,
+            "renewal_pct": 70.7207
+          },
+          "difference_pp": -7.39
+        },
+        "pre_stop_any_quality": {
+          "yes": {
+            "n": 152,
+            "paid": 89,
+            "cancelled": 48,
+            "failed": 15,
+            "renewal_pct": 58.5526
+          },
+          "no": {
+            "n": 130,
+            "paid": 106,
+            "cancelled": 20,
+            "failed": 4,
+            "renewal_pct": 81.5385
+          },
+          "difference_pp": -22.99
+        },
+        "pre_stop_support_ticket": {
+          "yes": {
+            "n": 65,
+            "paid": 37,
+            "cancelled": 22,
+            "failed": 6,
+            "renewal_pct": 56.9231
+          },
+          "no": {
+            "n": 217,
+            "paid": 158,
+            "cancelled": 46,
+            "failed": 13,
+            "renewal_pct": 72.8111
+          },
+          "difference_pp": -15.89
+        },
+        "pre_stop_Bank synchronization issue": {
+          "yes": {
+            "n": 31,
+            "paid": 19,
+            "cancelled": 8,
+            "failed": 4,
+            "renewal_pct": 61.2903
+          },
+          "no": {
+            "n": 251,
+            "paid": 176,
+            "cancelled": 60,
+            "failed": 15,
+            "renewal_pct": 70.1195
+          },
+          "difference_pp": -8.83
+        },
+        "pre_stop_Duplicate charge shown": {
+          "yes": {
+            "n": 14,
+            "paid": 7,
+            "cancelled": 6,
+            "failed": 1,
+            "renewal_pct": 50.0
+          },
+          "no": {
+            "n": 268,
+            "paid": 188,
+            "cancelled": 62,
+            "failed": 18,
+            "renewal_pct": 70.1493
+          },
+          "difference_pp": -20.15
+        },
+        "pre_stop_Wrong spending category": {
+          "yes": {
+            "n": 11,
+            "paid": 4,
+            "cancelled": 6,
+            "failed": 1,
+            "renewal_pct": 36.3636
+          },
+          "no": {
+            "n": 271,
+            "paid": 191,
+            "cancelled": 62,
+            "failed": 18,
+            "renewal_pct": 70.4797
+          },
+          "difference_pp": -34.12
+        },
+        "pre_stop_Insight shows wrong amount": {
+          "yes": {
+            "n": 14,
+            "paid": 7,
+            "cancelled": 6,
+            "failed": 1,
+            "renewal_pct": 50.0
+          },
+          "no": {
+            "n": 268,
+            "paid": 188,
+            "cancelled": 62,
+            "failed": 18,
+            "renewal_pct": 70.1493
+          },
+          "difference_pp": -20.15
+        }
+      }
+    },
+    "first7": {
+      "population": {
+        "n": 282,
+        "paid": 195,
+        "cancelled": 68,
+        "failed": 19,
+        "renewal_pct": 69.1489
+      },
+      "comparisons": {
+        "first7_sync_failed": {
+          "yes": {
+            "n": 28,
+            "paid": 19,
+            "cancelled": 6,
+            "failed": 3,
+            "renewal_pct": 67.8571
+          },
+          "no": {
+            "n": 254,
+            "paid": 176,
+            "cancelled": 62,
+            "failed": 16,
+            "renewal_pct": 69.2913
+          },
+          "difference_pp": -1.43
+        },
+        "first7_duplicate_transaction": {
+          "yes": {
+            "n": 10,
+            "paid": 4,
+            "cancelled": 5,
+            "failed": 1,
+            "renewal_pct": 40.0
+          },
+          "no": {
+            "n": 272,
+            "paid": 191,
+            "cancelled": 63,
+            "failed": 18,
+            "renewal_pct": 70.2206
+          },
+          "difference_pp": -30.22
+        },
+        "first7_category_corrected": {
+          "yes": {
+            "n": 32,
+            "paid": 13,
+            "cancelled": 16,
+            "failed": 3,
+            "renewal_pct": 40.625
+          },
+          "no": {
+            "n": 250,
+            "paid": 182,
+            "cancelled": 52,
+            "failed": 16,
+            "renewal_pct": 72.8
+          },
+          "difference_pp": -32.17
+        },
+        "first7_import_delay_3d": {
+          "yes": {
+            "n": 5,
+            "paid": 4,
+            "cancelled": 1,
+            "failed": 0,
+            "renewal_pct": 80.0
+          },
+          "no": {
+            "n": 277,
+            "paid": 191,
+            "cancelled": 67,
+            "failed": 19,
+            "renewal_pct": 68.9531
+          },
+          "difference_pp": 11.05
+        },
+        "first7_any_quality": {
+          "yes": {
+            "n": 64,
+            "paid": 34,
+            "cancelled": 23,
+            "failed": 7,
+            "renewal_pct": 53.125
+          },
+          "no": {
+            "n": 218,
+            "paid": 161,
+            "cancelled": 45,
+            "failed": 12,
+            "renewal_pct": 73.8532
+          },
+          "difference_pp": -20.73
+        },
+        "first7_support_ticket": {
+          "yes": {
+            "n": 22,
+            "paid": 11,
+            "cancelled": 7,
+            "failed": 4,
+            "renewal_pct": 50.0
+          },
+          "no": {
+            "n": 260,
+            "paid": 184,
+            "cancelled": 61,
+            "failed": 15,
+            "renewal_pct": 70.7692
+          },
+          "difference_pp": -20.77
+        },
+        "first7_Bank synchronization issue": {
+          "yes": {
+            "n": 10,
+            "paid": 8,
+            "cancelled": 0,
+            "failed": 2,
+            "renewal_pct": 80.0
+          },
+          "no": {
+            "n": 272,
+            "paid": 187,
+            "cancelled": 68,
+            "failed": 17,
+            "renewal_pct": 68.75
+          },
+          "difference_pp": 11.25
+        },
+        "first7_Duplicate charge shown": {
+          "yes": {
+            "n": 5,
+            "paid": 1,
+            "cancelled": 3,
+            "failed": 1,
+            "renewal_pct": 20.0
+          },
+          "no": {
+            "n": 277,
+            "paid": 194,
+            "cancelled": 65,
+            "failed": 18,
+            "renewal_pct": 70.0361
+          },
+          "difference_pp": -50.04
+        },
+        "first7_Wrong spending category": {
+          "yes": {
+            "n": 4,
+            "paid": 0,
+            "cancelled": 3,
+            "failed": 1,
+            "renewal_pct": 0.0
+          },
+          "no": {
+            "n": 278,
+            "paid": 195,
+            "cancelled": 65,
+            "failed": 18,
+            "renewal_pct": 70.1439
+          },
+          "difference_pp": -70.14
+        },
+        "first7_Insight shows wrong amount": {
+          "yes": {
+            "n": 3,
+            "paid": 2,
+            "cancelled": 1,
+            "failed": 0,
+            "renewal_pct": 66.6667
+          },
+          "no": {
+            "n": 279,
+            "paid": 193,
+            "cancelled": 67,
+            "failed": 19,
+            "renewal_pct": 69.1756
+          },
+          "difference_pp": -2.51
+        }
+      }
+    },
+    "trial": {
+      "population": {
+        "n": 282,
+        "paid": 195,
+        "cancelled": 68,
+        "failed": 19,
+        "renewal_pct": 69.1489
+      },
+      "comparisons": {
+        "trial_sync_failed": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 282,
+            "paid": 195,
+            "cancelled": 68,
+            "failed": 19,
+            "renewal_pct": 69.1489
+          },
+          "difference_pp": null
+        },
+        "trial_duplicate_transaction": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 282,
+            "paid": 195,
+            "cancelled": 68,
+            "failed": 19,
+            "renewal_pct": 69.1489
+          },
+          "difference_pp": null
+        },
+        "trial_category_corrected": {
+          "yes": {
+            "n": 18,
+            "paid": 7,
+            "cancelled": 9,
+            "failed": 2,
+            "renewal_pct": 38.8889
+          },
+          "no": {
+            "n": 264,
+            "paid": 188,
+            "cancelled": 59,
+            "failed": 17,
+            "renewal_pct": 71.2121
+          },
+          "difference_pp": -32.32
+        },
+        "trial_import_delay_3d": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 282,
+            "paid": 195,
+            "cancelled": 68,
+            "failed": 19,
+            "renewal_pct": 69.1489
+          },
+          "difference_pp": null
+        },
+        "trial_any_quality": {
+          "yes": {
+            "n": 18,
+            "paid": 7,
+            "cancelled": 9,
+            "failed": 2,
+            "renewal_pct": 38.8889
+          },
+          "no": {
+            "n": 264,
+            "paid": 188,
+            "cancelled": 59,
+            "failed": 17,
+            "renewal_pct": 71.2121
+          },
+          "difference_pp": -32.32
+        },
+        "trial_support_ticket": {
+          "yes": {
+            "n": 3,
+            "paid": 2,
+            "cancelled": 1,
+            "failed": 0,
+            "renewal_pct": 66.6667
+          },
+          "no": {
+            "n": 279,
+            "paid": 193,
+            "cancelled": 67,
+            "failed": 19,
+            "renewal_pct": 69.1756
+          },
+          "difference_pp": -2.51
+        },
+        "trial_Bank synchronization issue": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 282,
+            "paid": 195,
+            "cancelled": 68,
+            "failed": 19,
+            "renewal_pct": 69.1489
+          },
+          "difference_pp": null
+        },
+        "trial_Duplicate charge shown": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 282,
+            "paid": 195,
+            "cancelled": 68,
+            "failed": 19,
+            "renewal_pct": 69.1489
+          },
+          "difference_pp": null
+        },
+        "trial_Wrong spending category": {
+          "yes": {
+            "n": 3,
+            "paid": 2,
+            "cancelled": 1,
+            "failed": 0,
+            "renewal_pct": 66.6667
+          },
+          "no": {
+            "n": 279,
+            "paid": 193,
+            "cancelled": 67,
+            "failed": 19,
+            "renewal_pct": 69.1756
+          },
+          "difference_pp": -2.51
+        },
+        "trial_Insight shows wrong amount": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 282,
+            "paid": 195,
+            "cancelled": 68,
+            "failed": 19,
+            "renewal_pct": 69.1489
+          },
+          "difference_pp": null
+        }
+      }
+    }
+  },
+  "manual": {
+    "paid_window": {
+      "population": {
+        "n": 73,
+        "paid": 57,
+        "cancelled": 14,
+        "failed": 2,
+        "renewal_pct": 78.0822
+      },
+      "comparisons": {
+        "paid_window_sync_failed": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "paid_window_duplicate_transaction": {
+          "yes": {
+            "n": 2,
+            "paid": 2,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": 100.0
+          },
+          "no": {
+            "n": 71,
+            "paid": 55,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 77.4648
+          },
+          "difference_pp": 22.54
+        },
+        "paid_window_category_corrected": {
+          "yes": {
+            "n": 15,
+            "paid": 10,
+            "cancelled": 3,
+            "failed": 2,
+            "renewal_pct": 66.6667
+          },
+          "no": {
+            "n": 58,
+            "paid": 47,
+            "cancelled": 11,
+            "failed": 0,
+            "renewal_pct": 81.0345
+          },
+          "difference_pp": -14.37
+        },
+        "paid_window_import_delay_3d": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "paid_window_any_quality": {
+          "yes": {
+            "n": 15,
+            "paid": 10,
+            "cancelled": 3,
+            "failed": 2,
+            "renewal_pct": 66.6667
+          },
+          "no": {
+            "n": 58,
+            "paid": 47,
+            "cancelled": 11,
+            "failed": 0,
+            "renewal_pct": 81.0345
+          },
+          "difference_pp": -14.37
+        },
+        "paid_window_support_ticket": {
+          "yes": {
+            "n": 2,
+            "paid": 2,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": 100.0
+          },
+          "no": {
+            "n": 71,
+            "paid": 55,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 77.4648
+          },
+          "difference_pp": 22.54
+        },
+        "paid_window_Bank synchronization issue": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "paid_window_Duplicate charge shown": {
+          "yes": {
+            "n": 1,
+            "paid": 1,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": 100.0
+          },
+          "no": {
+            "n": 72,
+            "paid": 56,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 77.7778
+          },
+          "difference_pp": 22.22
+        },
+        "paid_window_Wrong spending category": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "paid_window_Insight shows wrong amount": {
+          "yes": {
+            "n": 1,
+            "paid": 1,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": 100.0
+          },
+          "no": {
+            "n": 72,
+            "paid": 56,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 77.7778
+          },
+          "difference_pp": 22.22
+        }
+      }
+    },
+    "pre_stop": {
+      "population": {
+        "n": 73,
+        "paid": 57,
+        "cancelled": 14,
+        "failed": 2,
+        "renewal_pct": 78.0822
+      },
+      "comparisons": {
+        "pre_stop_sync_failed": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "pre_stop_duplicate_transaction": {
+          "yes": {
+            "n": 2,
+            "paid": 2,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": 100.0
+          },
+          "no": {
+            "n": 71,
+            "paid": 55,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 77.4648
+          },
+          "difference_pp": 22.54
+        },
+        "pre_stop_category_corrected": {
+          "yes": {
+            "n": 15,
+            "paid": 10,
+            "cancelled": 3,
+            "failed": 2,
+            "renewal_pct": 66.6667
+          },
+          "no": {
+            "n": 58,
+            "paid": 47,
+            "cancelled": 11,
+            "failed": 0,
+            "renewal_pct": 81.0345
+          },
+          "difference_pp": -14.37
+        },
+        "pre_stop_import_delay_3d": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "pre_stop_any_quality": {
+          "yes": {
+            "n": 15,
+            "paid": 10,
+            "cancelled": 3,
+            "failed": 2,
+            "renewal_pct": 66.6667
+          },
+          "no": {
+            "n": 58,
+            "paid": 47,
+            "cancelled": 11,
+            "failed": 0,
+            "renewal_pct": 81.0345
+          },
+          "difference_pp": -14.37
+        },
+        "pre_stop_support_ticket": {
+          "yes": {
+            "n": 2,
+            "paid": 2,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": 100.0
+          },
+          "no": {
+            "n": 71,
+            "paid": 55,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 77.4648
+          },
+          "difference_pp": 22.54
+        },
+        "pre_stop_Bank synchronization issue": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "pre_stop_Duplicate charge shown": {
+          "yes": {
+            "n": 1,
+            "paid": 1,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": 100.0
+          },
+          "no": {
+            "n": 72,
+            "paid": 56,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 77.7778
+          },
+          "difference_pp": 22.22
+        },
+        "pre_stop_Wrong spending category": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "pre_stop_Insight shows wrong amount": {
+          "yes": {
+            "n": 1,
+            "paid": 1,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": 100.0
+          },
+          "no": {
+            "n": 72,
+            "paid": 56,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 77.7778
+          },
+          "difference_pp": 22.22
+        }
+      }
+    },
+    "first7": {
+      "population": {
+        "n": 73,
+        "paid": 57,
+        "cancelled": 14,
+        "failed": 2,
+        "renewal_pct": 78.0822
+      },
+      "comparisons": {
+        "first7_sync_failed": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "first7_duplicate_transaction": {
+          "yes": {
+            "n": 1,
+            "paid": 1,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": 100.0
+          },
+          "no": {
+            "n": 72,
+            "paid": 56,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 77.7778
+          },
+          "difference_pp": 22.22
+        },
+        "first7_category_corrected": {
+          "yes": {
+            "n": 6,
+            "paid": 5,
+            "cancelled": 1,
+            "failed": 0,
+            "renewal_pct": 83.3333
+          },
+          "no": {
+            "n": 67,
+            "paid": 52,
+            "cancelled": 13,
+            "failed": 2,
+            "renewal_pct": 77.6119
+          },
+          "difference_pp": 5.72
+        },
+        "first7_import_delay_3d": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "first7_any_quality": {
+          "yes": {
+            "n": 7,
+            "paid": 6,
+            "cancelled": 1,
+            "failed": 0,
+            "renewal_pct": 85.7143
+          },
+          "no": {
+            "n": 66,
+            "paid": 51,
+            "cancelled": 13,
+            "failed": 2,
+            "renewal_pct": 77.2727
+          },
+          "difference_pp": 8.44
+        },
+        "first7_support_ticket": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "first7_Bank synchronization issue": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "first7_Duplicate charge shown": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "first7_Wrong spending category": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "first7_Insight shows wrong amount": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        }
+      }
+    },
+    "trial": {
+      "population": {
+        "n": 73,
+        "paid": 57,
+        "cancelled": 14,
+        "failed": 2,
+        "renewal_pct": 78.0822
+      },
+      "comparisons": {
+        "trial_sync_failed": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "trial_duplicate_transaction": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "trial_category_corrected": {
+          "yes": {
+            "n": 8,
+            "paid": 6,
+            "cancelled": 2,
+            "failed": 0,
+            "renewal_pct": 75.0
+          },
+          "no": {
+            "n": 65,
+            "paid": 51,
+            "cancelled": 12,
+            "failed": 2,
+            "renewal_pct": 78.4615
+          },
+          "difference_pp": -3.46
+        },
+        "trial_import_delay_3d": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "trial_any_quality": {
+          "yes": {
+            "n": 8,
+            "paid": 6,
+            "cancelled": 2,
+            "failed": 0,
+            "renewal_pct": 75.0
+          },
+          "no": {
+            "n": 65,
+            "paid": 51,
+            "cancelled": 12,
+            "failed": 2,
+            "renewal_pct": 78.4615
+          },
+          "difference_pp": -3.46
+        },
+        "trial_support_ticket": {
+          "yes": {
+            "n": 1,
+            "paid": 1,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": 100.0
+          },
+          "no": {
+            "n": 72,
+            "paid": 56,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 77.7778
+          },
+          "difference_pp": 22.22
+        },
+        "trial_Bank synchronization issue": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "trial_Duplicate charge shown": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        },
+        "trial_Wrong spending category": {
+          "yes": {
+            "n": 1,
+            "paid": 1,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": 100.0
+          },
+          "no": {
+            "n": 72,
+            "paid": 56,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 77.7778
+          },
+          "difference_pp": 22.22
+        },
+        "trial_Insight shows wrong amount": {
+          "yes": {
+            "n": 0,
+            "paid": 0,
+            "cancelled": 0,
+            "failed": 0,
+            "renewal_pct": null
+          },
+          "no": {
+            "n": 73,
+            "paid": 57,
+            "cancelled": 14,
+            "failed": 2,
+            "renewal_pct": 78.0822
+          },
+          "difference_pp": null
+        }
+      }
+    }
+  },
+  "exit_reasons": {
+    "missing_transactions": 10,
+    "incorrect_insights": 1,
+    "price": 16,
+    "wrong_spending_categories": 6,
+    "not_enough_value": 10,
+    "not_using_enough": 9,
+    "no_answer": 14,
+    "switched_to_bank_app": 4,
+    "duplicate_expenses": 5,
+    "bank_connection_unreliable": 5,
+    "incorrect_balance": 2
+  },
+  "data_related_exit_responses": 29,
+  "respondents": 68,
+  "data_exit_with_quality_pre_stop": 26,
+  "pre_stop_overlap": {
+    "sync_failed + duplicate_transaction": 10,
+    "sync_failed + category_corrected": 18,
+    "sync_failed + import_delay_3d": 60,
+    "duplicate_transaction + category_corrected": 11,
+    "duplicate_transaction + import_delay_3d": 7,
+    "category_corrected + import_delay_3d": 14
+  },
+  "pre_stop_quality_count_per_user": {
+    "2": 51,
+    "0": 188,
+    "3": 21,
+    "1": 94,
+    "4": 1
+  },
+  "feedback_among_insight_openers": {
+    "thumbs_down": {
+      "yes": {
+        "n": 35,
+        "paid": 22,
+        "cancelled": 8,
+        "failed": 5,
+        "renewal_pct": 62.8571
+      },
+      "no": {
+        "n": 159,
+        "paid": 125,
+        "cancelled": 25,
+        "failed": 9,
+        "renewal_pct": 78.6164
+      },
+      "difference_pp": -15.76
+    }
+  },
+  "feedback_among_reacting_openers": {
+    "thumbs_down": {
+      "yes": {
+        "n": 35,
+        "paid": 22,
+        "cancelled": 8,
+        "failed": 5,
+        "renewal_pct": 62.8571
+      },
+      "no": {
+        "n": 62,
+        "paid": 53,
+        "cancelled": 6,
+        "failed": 3,
+        "renewal_pct": 85.4839
+      },
+      "difference_pp": -22.63
+    }
+  }
+}

@@ -1,0 +1,1640 @@
+{
+  "user_n": 400,
+  "paid_n": 355,
+  "status": {
+    "failed": 21,
+    "paid": 252,
+    "cancelled": 82,
+    "not_eligible": 45
+  },
+  "overall_paid_renewal": {
+    "n": 355,
+    "renewals": 252,
+    "renewal_rate": 0.7098591549295775,
+    "wilson_ci95": [
+      0.6606032729504602,
+      0.7546218810484048
+    ]
+  },
+  "full_window": {
+    "exposed": {
+      "n": 194,
+      "renewals": 147,
+      "renewal_rate": 0.7577319587628866,
+      "wilson_ci95": [
+        0.6928153646761773,
+        0.8126398649611611
+      ]
+    },
+    "unexposed": {
+      "n": 161,
+      "renewals": 105,
+      "renewal_rate": 0.6521739130434783,
+      "wilson_ci95": [
+        0.5758339872169711,
+        0.7214213291976914
+      ]
+    },
+    "risk_difference_pp": 10.555804571940829,
+    "newcombe_ci95_pp": [
+      1.0640350678634405,
+      19.959347754313704
+    ],
+    "z_pooled": 2.1817271590596876,
+    "p_two_sided": 0.029129675255025685
+  },
+  "dose_full_window": {
+    "0": {
+      "n": 161,
+      "renewals": 105,
+      "renewal_rate": 0.6521739130434783,
+      "wilson_ci95": [
+        0.5758339872169711,
+        0.7214213291976914
+      ]
+    },
+    "1": {
+      "n": 102,
+      "renewals": 73,
+      "renewal_rate": 0.7156862745098039,
+      "wilson_ci95": [
+        0.6215651983133919,
+        0.7941509160548006
+      ]
+    },
+    "2": {
+      "n": 61,
+      "renewals": 49,
+      "renewal_rate": 0.8032786885245902,
+      "wilson_ci95": [
+        0.6869005942449246,
+        0.8837219776857282
+      ]
+    },
+    "3": {
+      "n": 17,
+      "renewals": 13,
+      "renewal_rate": 0.7647058823529411,
+      "wilson_ci95": [
+        0.5273820188043501,
+        0.9044495567791988
+      ]
+    },
+    "4": {
+      "n": 6,
+      "renewals": 5,
+      "renewal_rate": 0.8333333333333334,
+      "wilson_ci95": [
+        0.4364971778135299,
+        0.9699466302516934
+      ]
+    },
+    "5": {
+      "n": 5,
+      "renewals": 4,
+      "renewal_rate": 0.8,
+      "wilson_ci95": [
+        0.3755346297625255,
+        0.9637758913675698
+      ]
+    },
+    "6": {
+      "n": 3,
+      "renewals": 3,
+      "renewal_rate": 1.0,
+      "wilson_ci95": [
+        0.4385029682449546,
+        1.0
+      ]
+    }
+  },
+  "dose_full_window_3_plus": {
+    "n": 31,
+    "renewals": 25,
+    "renewal_rate": 0.8064516129032258,
+    "wilson_ci95": [
+      0.6371974218820453,
+      0.908129916384139
+    ]
+  },
+  "dose_first_7_days": {
+    "0": {
+      "n": 297,
+      "renewals": 213,
+      "renewal_rate": 0.7171717171717171,
+      "wilson_ci95": [
+        0.6634308267300525,
+        0.7653664557511691
+      ]
+    },
+    "1": {
+      "n": 47,
+      "renewals": 34,
+      "renewal_rate": 0.723404255319149,
+      "wilson_ci95": [
+        0.5824143637512111,
+        0.8306343663031734
+      ]
+    },
+    "2": {
+      "n": 8,
+      "renewals": 2,
+      "renewal_rate": 0.25,
+      "wilson_ci95": [
+        0.07147921275210906,
+        0.5907245696898311
+      ]
+    },
+    "3": {
+      "n": 3,
+      "renewals": 3,
+      "renewal_rate": 1.0,
+      "wilson_ci95": [
+        0.4385029682449546,
+        1.0
+      ]
+    }
+  },
+  "landmarks": {
+    "days_0_to_4": {
+      "exposed": {
+        "n": 47,
+        "renewals": 31,
+        "renewal_rate": 0.6595744680851063,
+        "wilson_ci95": [
+          0.5167092456194194,
+          0.7783255615622838
+        ]
+      },
+      "unexposed": {
+        "n": 308,
+        "renewals": 221,
+        "renewal_rate": 0.7175324675324676,
+        "wilson_ci95": [
+          0.6648136249610713,
+          0.7648919071601362
+        ]
+      },
+      "risk_difference_pp": -5.795799944736125,
+      "newcombe_ci95_pp": [
+        -20.846842537200274,
+        7.196928238402708
+      ],
+      "z_pooled": -0.8155169037887614,
+      "p_two_sided": 0.4147764927236562,
+      "cancelled_before_cutoff": 0,
+      "cancelled_on_cutoff": 0,
+      "excluded_n": 0,
+      "excluded_within_window_opener": 0
+    },
+    "days_0_to_6": {
+      "exposed": {
+        "n": 58,
+        "renewals": 39,
+        "renewal_rate": 0.6724137931034483,
+        "wilson_ci95": [
+          0.544240546784708,
+          0.7791670891507392
+        ]
+      },
+      "unexposed": {
+        "n": 297,
+        "renewals": 213,
+        "renewal_rate": 0.7171717171717171,
+        "wilson_ci95": [
+          0.6634308267300525,
+          0.7653664557511691
+        ]
+      },
+      "risk_difference_pp": -4.4757924068268835,
+      "newcombe_ci95_pp": [
+        -18.169263076684906,
+        7.475922751435353
+      ],
+      "z_pooled": -0.6870011284092367,
+      "p_two_sided": 0.49208201734298085,
+      "cancelled_before_cutoff": 0,
+      "cancelled_on_cutoff": 0,
+      "excluded_n": 0,
+      "excluded_within_window_opener": 0
+    },
+    "days_1_to_6": {
+      "exposed": {
+        "n": 54,
+        "renewals": 36,
+        "renewal_rate": 0.6666666666666666,
+        "wilson_ci95": [
+          0.5336096360112936,
+          0.7775858346250741
+        ]
+      },
+      "unexposed": {
+        "n": 301,
+        "renewals": 216,
+        "renewal_rate": 0.717607973421927,
+        "wilson_ci95": [
+          0.6642577609926652,
+          0.7654738132714949
+        ]
+      },
+      "risk_difference_pp": -5.094130675526031,
+      "newcombe_ci95_pp": [
+        -19.234608754901338,
+        7.214121428990176
+      ],
+      "z_pooled": -0.7595309977583256,
+      "p_two_sided": 0.44753497849050783,
+      "cancelled_before_cutoff": 0,
+      "cancelled_on_cutoff": 0,
+      "excluded_n": 0,
+      "excluded_within_window_opener": 0
+    },
+    "days_0_to_9": {
+      "exposed": {
+        "n": 86,
+        "renewals": 58,
+        "renewal_rate": 0.6744186046511628,
+        "wilson_ci95": [
+          0.569778553659483,
+          0.7641430054268858
+        ]
+      },
+      "unexposed": {
+        "n": 266,
+        "renewals": 194,
+        "renewal_rate": 0.7293233082706767,
+        "wilson_ci95": [
+          0.6729456228530932,
+          0.7791717075719076
+        ]
+      },
+      "risk_difference_pp": -5.4904703619513935,
+      "newcombe_ci95_pp": [
+        -17.081157651511184,
+        5.106185482043249
+      ],
+      "z_pooled": -0.9814555987545284,
+      "p_two_sided": 0.32636811996444276,
+      "cancelled_before_cutoff": 0,
+      "cancelled_on_cutoff": 3,
+      "excluded_n": 3,
+      "excluded_within_window_opener": 1
+    },
+    "days_0_to_13": {
+      "exposed": {
+        "n": 114,
+        "renewals": 87,
+        "renewal_rate": 0.7631578947368421,
+        "wilson_ci95": [
+          0.6773413305318412,
+          0.8318173357003475
+        ]
+      },
+      "unexposed": {
+        "n": 212,
+        "renewals": 165,
+        "renewal_rate": 0.7783018867924528,
+        "wilson_ci95": [
+          0.7177118012710287,
+          0.828985763898905
+        ]
+      },
+      "risk_difference_pp": -1.5143992055610678,
+      "newcombe_ci95_pp": [
+        -11.48101251725978,
+        7.642716768868091
+      ],
+      "z_pooled": -0.3112815634075722,
+      "p_two_sided": 0.7555865818218617,
+      "cancelled_before_cutoff": 18,
+      "cancelled_on_cutoff": 11,
+      "excluded_n": 29,
+      "excluded_within_window_opener": 9
+    },
+    "days_1_to_13": {
+      "exposed": {
+        "n": 110,
+        "renewals": 84,
+        "renewal_rate": 0.7636363636363637,
+        "wilson_ci95": [
+          0.6761922754696255,
+          0.8332881950095246
+        ]
+      },
+      "unexposed": {
+        "n": 216,
+        "renewals": 168,
+        "renewal_rate": 0.7777777777777778,
+        "wilson_ci95": [
+          0.71775405931855,
+          0.8280938469122477
+        ]
+      },
+      "risk_difference_pp": -1.4141414141414121,
+      "newcombe_ci95_pp": [
+        -11.502835763985225,
+        7.780544220130096
+      ],
+      "z_pooled": -0.2882097900226202,
+      "p_two_sided": 0.7731861552454622,
+      "cancelled_before_cutoff": 18,
+      "cancelled_on_cutoff": 11,
+      "excluded_n": 29,
+      "excluded_within_window_opener": 9
+    },
+    "days_0_to_20": {
+      "exposed": {
+        "n": 139,
+        "renewals": 118,
+        "renewal_rate": 0.8489208633093526,
+        "wilson_ci95": [
+          0.7800627969772042,
+          0.8990117574332354
+        ]
+      },
+      "unexposed": {
+        "n": 163,
+        "renewals": 134,
+        "renewal_rate": 0.8220858895705522,
+        "wilson_ci95": [
+          0.7561670823551125,
+          0.8731728955028153
+        ]
+      },
+      "risk_difference_pp": 2.6834973738800394,
+      "newcombe_ci95_pp": [
+        -5.890483891626457,
+        10.962619802517226
+      ],
+      "z_pooled": 0.6253462874345865,
+      "p_two_sided": 0.5317438066549434,
+      "cancelled_before_cutoff": 50,
+      "cancelled_on_cutoff": 3,
+      "excluded_n": 53,
+      "excluded_within_window_opener": 22
+    }
+  },
+  "day_14_landmark_accepting_cancel_on_cutoff": {
+    "exposed": {
+      "n": 119,
+      "renewals": 87,
+      "renewal_rate": 0.7310924369747899,
+      "wilson_ci95": [
+        0.6451249434289896,
+        0.8026066329297779
+      ]
+    },
+    "unexposed": {
+      "n": 218,
+      "renewals": 165,
+      "renewal_rate": 0.7568807339449541,
+      "wilson_ci95": [
+        0.6958093286690571,
+        0.809055724939003
+      ]
+    },
+    "risk_difference_pp": -2.578829697016427,
+    "newcombe_ci95_pp": [
+      -12.634991803792694,
+      6.825422939669427
+    ],
+    "z_pooled": -0.5209902639461945,
+    "p_two_sided": 0.6023735537390116,
+    "cancelled_before_cutoff": 18,
+    "cancelled_on_cutoff": 11,
+    "excluded_n": 18,
+    "excluded_within_window_opener": 4
+  },
+  "opening_timing": {
+    "opens_on_payment_day": 8,
+    "users_who_opened_on_payment_day": 8,
+    "full_openers_first_after_first_7_days": 136,
+    "cancelled_before_last_day_of_possible_opening": 82,
+    "cancellation_by_paid_day": {
+      "10": 3,
+      "11": 5,
+      "12": 7,
+      "13": 3,
+      "14": 11,
+      "15": 4,
+      "16": 5,
+      "17": 3,
+      "18": 3,
+      "19": 2,
+      "20": 4,
+      "21": 3,
+      "22": 5,
+      "23": 3,
+      "24": 4,
+      "25": 8,
+      "26": 7,
+      "27": 2
+    }
+  },
+  "trial_tracked_days_median": 2,
+  "profiles": {
+    "full_window": {
+      "exposed": {
+        "n": 194,
+        "bank_connected": 173,
+        "median_trial_transactions_observed": 2.0,
+        "median_trial_tracked_days": 2.0,
+        "trial_data_quality_signal": 12,
+        "trial_sync_failed_signal": 0,
+        "goals": {
+          "saving": 42,
+          "expense_tracking": 54,
+          "budgeting": 55,
+          "subscriptions": 43
+        },
+        "signup_fortnights": {
+          "3": 60,
+          "2": 51,
+          "1": 83
+        }
+      },
+      "unexposed": {
+        "n": 161,
+        "bank_connected": 109,
+        "median_trial_transactions_observed": 2,
+        "median_trial_tracked_days": 2,
+        "trial_data_quality_signal": 14,
+        "trial_sync_failed_signal": 0,
+        "goals": {
+          "budgeting": 41,
+          "subscriptions": 42,
+          "saving": 43,
+          "expense_tracking": 35
+        },
+        "signup_fortnights": {
+          "3": 49,
+          "2": 63,
+          "1": 49
+        }
+      }
+    },
+    "day_7": {
+      "exposed": {
+        "n": 58,
+        "bank_connected": 54,
+        "median_trial_transactions_observed": 2.0,
+        "median_trial_tracked_days": 2.0,
+        "trial_data_quality_signal": 4,
+        "trial_sync_failed_signal": 0,
+        "goals": {
+          "saving": 10,
+          "budgeting": 20,
+          "expense_tracking": 15,
+          "subscriptions": 13
+        },
+        "signup_fortnights": {
+          "2": 14,
+          "1": 29,
+          "3": 15
+        }
+      },
+      "unexposed": {
+        "n": 297,
+        "bank_connected": 228,
+        "median_trial_transactions_observed": 2,
+        "median_trial_tracked_days": 2,
+        "trial_data_quality_signal": 22,
+        "trial_sync_failed_signal": 0,
+        "goals": {
+          "saving": 75,
+          "budgeting": 76,
+          "expense_tracking": 74,
+          "subscriptions": 72
+        },
+        "signup_fortnights": {
+          "3": 94,
+          "2": 100,
+          "1": 103
+        }
+      }
+    }
+  },
+  "stratifications": {
+    "full_window": {
+      "bank": {
+        "strata": {
+          "0.0": {
+            "exposed": {
+              "n": 21,
+              "renewals": 15,
+              "renewal_rate": 0.7142857142857143,
+              "wilson_ci95": [
+                0.5004361928391441,
+                0.8618613704787788
+              ]
+            },
+            "unexposed": {
+              "n": 52,
+              "renewals": 42,
+              "renewal_rate": 0.8076923076923077,
+              "wilson_ci95": [
+                0.6810113918634199,
+                0.8920395397526649
+              ]
+            },
+            "risk_difference_pp": -9.340659340659341,
+            "newcombe_ci95_pp": [
+              -32.328933173022406,
+              10.108409720881712
+            ],
+            "z_pooled": -0.8732786919419736,
+            "p_two_sided": 0.3825111918312304,
+            "weight": 14.95890410958904
+          },
+          "1.0": {
+            "exposed": {
+              "n": 173,
+              "renewals": 132,
+              "renewal_rate": 0.7630057803468208,
+              "wilson_ci95": [
+                0.694358543402499,
+                0.8202266709858765
+              ]
+            },
+            "unexposed": {
+              "n": 109,
+              "renewals": 63,
+              "renewal_rate": 0.5779816513761468,
+              "wilson_ci95": [
+                0.4841634939231809,
+                0.6664903542073464
+              ]
+            },
+            "risk_difference_pp": 18.5024128970674,
+            "newcombe_ci95_pp": [
+              7.301415791027487,
+              29.491533423022275
+            ],
+            "z_pooled": 3.275761626249135,
+            "p_two_sided": 0.0010537746166728692,
+            "weight": 66.86879432624113
+          }
+        },
+        "overlap_n": 355,
+        "overlap_weighted_difference_pp": 13.412426796002384
+      },
+      "trial_activity": {
+        "strata": {
+          "False": {
+            "exposed": {
+              "n": 130,
+              "renewals": 104,
+              "renewal_rate": 0.8,
+              "wilson_ci95": [
+                0.723078551876637,
+                0.8597005114067041
+              ]
+            },
+            "unexposed": {
+              "n": 105,
+              "renewals": 74,
+              "renewal_rate": 0.7047619047619048,
+              "wilson_ci95": [
+                0.6115352732027236,
+                0.7835347714834505
+              ]
+            },
+            "risk_difference_pp": 9.523809523809524,
+            "newcombe_ci95_pp": [
+              -1.4862194102694541,
+              20.59420061631087
+            ],
+            "z_pooled": 1.6934154928618161,
+            "p_two_sided": 0.0903764079351632,
+            "weight": 58.08510638297872
+          },
+          "True": {
+            "exposed": {
+              "n": 64,
+              "renewals": 43,
+              "renewal_rate": 0.671875,
+              "wilson_ci95": [
+                0.549991058490915,
+                0.7742944209553081
+              ]
+            },
+            "unexposed": {
+              "n": 56,
+              "renewals": 31,
+              "renewal_rate": 0.5535714285714286,
+              "wilson_ci95": [
+                0.42413214789939474,
+                0.6761327874521665
+              ]
+            },
+            "risk_difference_pp": 11.830357142857139,
+            "newcombe_ci95_pp": [
+              -5.454602182661416,
+              28.336194040668218
+            ],
+            "z_pooled": 1.329773590092124,
+            "p_two_sided": 0.18359287994019272,
+            "weight": 29.866666666666667
+          }
+        },
+        "overlap_n": 355,
+        "overlap_weighted_difference_pp": 10.30706705802664
+      },
+      "goals": {
+        "strata": {
+          "budgeting": {
+            "exposed": {
+              "n": 55,
+              "renewals": 36,
+              "renewal_rate": 0.6545454545454545,
+              "wilson_ci95": [
+                0.5225390350756162,
+                0.7663729045791027
+              ]
+            },
+            "unexposed": {
+              "n": 41,
+              "renewals": 27,
+              "renewal_rate": 0.6585365853658537,
+              "wilson_ci95": [
+                0.505498365198297,
+                0.7844119174261516
+              ]
+            },
+            "risk_difference_pp": -0.3991130820399147,
+            "newcombe_ci95_pp": [
+              -18.639259463726983,
+              18.55506202875866
+            ],
+            "z_pooled": -0.0407265487061762,
+            "p_two_sided": 0.9675138963429268,
+            "weight": 23.489583333333332
+          },
+          "expense_tracking": {
+            "exposed": {
+              "n": 54,
+              "renewals": 43,
+              "renewal_rate": 0.7962962962962963,
+              "wilson_ci95": [
+                0.6709769331166456,
+                0.8822594591257861
+              ]
+            },
+            "unexposed": {
+              "n": 35,
+              "renewals": 24,
+              "renewal_rate": 0.6857142857142857,
+              "wilson_ci95": [
+                0.5202023638793082,
+                0.8144915532573419
+              ]
+            },
+            "risk_difference_pp": 11.058201058201057,
+            "newcombe_ci95_pp": [
+              -6.910807657810255,
+              29.70863312642862
+            ],
+            "z_pooled": 1.1813039212811314,
+            "p_two_sided": 0.23748201011470432,
+            "weight": 21.235955056179776
+          },
+          "saving": {
+            "exposed": {
+              "n": 42,
+              "renewals": 34,
+              "renewal_rate": 0.8095238095238095,
+              "wilson_ci95": [
+                0.6669922598996132,
+                0.9001799171835225
+              ]
+            },
+            "unexposed": {
+              "n": 43,
+              "renewals": 28,
+              "renewal_rate": 0.6511627906976745,
+              "wilson_ci95": [
+                0.5017178199285205,
+                0.775814100026473
+              ]
+            },
+            "risk_difference_pp": 15.836101882613507,
+            "newcombe_ci95_pp": [
+              -3.098837133833987,
+              33.315326448995954
+            ],
+            "z_pooled": 1.643073004275715,
+            "p_two_sided": 0.1003678295239502,
+            "weight": 21.24705882352941
+          },
+          "subscriptions": {
+            "exposed": {
+              "n": 43,
+              "renewals": 34,
+              "renewal_rate": 0.7906976744186046,
+              "wilson_ci95": [
+                0.6479435728926356,
+                0.885771657790044
+              ]
+            },
+            "unexposed": {
+              "n": 42,
+              "renewals": 26,
+              "renewal_rate": 0.6190476190476191,
+              "wilson_ci95": [
+                0.4681404026715268,
+                0.7500027423604485
+              ]
+            },
+            "risk_difference_pp": 17.165005537098555,
+            "newcombe_ci95_pp": [
+              -2.2071336902467404,
+              35.000938444713306
+            ],
+            "z_pooled": 1.7364674791129775,
+            "p_two_sided": 0.08248120979106299,
+            "weight": 21.24705882352941
+          }
+        },
+        "overlap_n": 355,
+        "overlap_weighted_difference_pp": 10.624129621353326
+      },
+      "signup_fortnight": {
+        "strata": {
+          "1": {
+            "exposed": {
+              "n": 83,
+              "renewals": 61,
+              "renewal_rate": 0.7349397590361446,
+              "wilson_ci95": [
+                0.6311383922971717,
+                0.8179558597987683
+              ]
+            },
+            "unexposed": {
+              "n": 49,
+              "renewals": 34,
+              "renewal_rate": 0.6938775510204082,
+              "wilson_ci95": [
+                0.5547210644108936,
+                0.8048450873199343
+              ]
+            },
+            "risk_difference_pp": 4.106220801573645,
+            "newcombe_ci95_pp": [
+              -11.088685532216438,
+              20.309986028006076
+            ],
+            "z_pooled": 0.5074621859091656,
+            "p_two_sided": 0.6118305623000759,
+            "weight": 30.810606060606062
+          },
+          "2": {
+            "exposed": {
+              "n": 51,
+              "renewals": 39,
+              "renewal_rate": 0.7647058823529411,
+              "wilson_ci95": [
+                0.6323777483983472,
+                0.8599505116553715
+              ]
+            },
+            "unexposed": {
+              "n": 63,
+              "renewals": 38,
+              "renewal_rate": 0.6031746031746031,
+              "wilson_ci95": [
+                0.4798091851165745,
+                0.7146808848095354
+              ]
+            },
+            "risk_difference_pp": 16.1531279178338,
+            "newcombe_ci95_pp": [
+              -1.1513182969266733,
+              31.738558865866505
+            ],
+            "z_pooled": 1.831547541447724,
+            "p_two_sided": 0.06701885851593037,
+            "weight": 28.18421052631579
+          },
+          "3": {
+            "exposed": {
+              "n": 60,
+              "renewals": 47,
+              "renewal_rate": 0.7833333333333333,
+              "wilson_ci95": [
+                0.6637997242680522,
+                0.8687695595180969
+              ]
+            },
+            "unexposed": {
+              "n": 49,
+              "renewals": 33,
+              "renewal_rate": 0.673469387755102,
+              "wilson_ci95": [
+                0.5337920531457016,
+                0.7879250299818813
+              ]
+            },
+            "risk_difference_pp": 10.986394557823132,
+            "newcombe_ci95_pp": [
+              -5.563039793149699,
+              27.359881220193028
+            ],
+            "z_pooled": 1.2912136652384905,
+            "p_two_sided": 0.19662959787573264,
+            "weight": 26.972477064220183
+          }
+        },
+        "overlap_n": 355,
+        "overlap_weighted_difference_pp": 10.214449558021895
+      },
+      "trial_known_quality_signal": {
+        "strata": {
+          "False": {
+            "exposed": {
+              "n": 182,
+              "renewals": 141,
+              "renewal_rate": 0.7747252747252747,
+              "wilson_ci95": [
+                0.7087156954946054,
+                0.8293773685319918
+              ]
+            },
+            "unexposed": {
+              "n": 147,
+              "renewals": 98,
+              "renewal_rate": 0.6666666666666666,
+              "wilson_ci95": [
+                0.5870742063506962,
+                0.7377701725295591
+              ]
+            },
+            "risk_difference_pp": 10.805860805860812,
+            "newcombe_ci95_pp": [
+              1.1038130342796006,
+              20.46081347099985
+            ],
+            "z_pooled": 2.1859059593979135,
+            "p_two_sided": 0.02882248616345537,
+            "weight": 81.31914893617021
+          },
+          "True": {
+            "exposed": {
+              "n": 12,
+              "renewals": 6,
+              "renewal_rate": 0.5,
+              "wilson_ci95": [
+                0.2537815976337061,
+                0.7462184023662939
+              ]
+            },
+            "unexposed": {
+              "n": 14,
+              "renewals": 7,
+              "renewal_rate": 0.5,
+              "wilson_ci95": [
+                0.26799202452413634,
+                0.7320079754758637
+              ]
+            },
+            "risk_difference_pp": 0.0,
+            "newcombe_ci95_pp": [
+              -33.830637349630166,
+              33.830637349630166
+            ],
+            "z_pooled": 0.0,
+            "p_two_sided": 1.0,
+            "weight": 6.461538461538462
+          }
+        },
+        "overlap_n": 355,
+        "overlap_weighted_difference_pp": 10.010441138084056
+      },
+      "trial_sync_failed": {
+        "strata": {
+          "False": {
+            "exposed": {
+              "n": 194,
+              "renewals": 147,
+              "renewal_rate": 0.7577319587628866,
+              "wilson_ci95": [
+                0.6928153646761773,
+                0.8126398649611611
+              ]
+            },
+            "unexposed": {
+              "n": 161,
+              "renewals": 105,
+              "renewal_rate": 0.6521739130434783,
+              "wilson_ci95": [
+                0.5758339872169711,
+                0.7214213291976914
+              ]
+            },
+            "risk_difference_pp": 10.555804571940829,
+            "newcombe_ci95_pp": [
+              1.0640350678634405,
+              19.959347754313704
+            ],
+            "z_pooled": 2.1817271590596876,
+            "p_two_sided": 0.029129675255025685,
+            "weight": 87.9830985915493
+          }
+        },
+        "overlap_n": 355,
+        "overlap_weighted_difference_pp": 10.555804571940829
+      },
+      "bank_and_trial_activity": {
+        "strata": {
+          "0.0 | False": {
+            "exposed": {
+              "n": 16,
+              "renewals": 13,
+              "renewal_rate": 0.8125,
+              "wilson_ci95": [
+                0.5699111903802587,
+                0.9340840092857186
+              ]
+            },
+            "unexposed": {
+              "n": 35,
+              "renewals": 29,
+              "renewal_rate": 0.8285714285714286,
+              "wilson_ci95": [
+                0.6731771770095505,
+                0.9189735994629842
+              ]
+            },
+            "risk_difference_pp": -1.6071428571428625,
+            "newcombe_ci95_pp": [
+              -27.495727803916044,
+              18.123555238075653
+            ],
+            "z_pooled": -0.13969719439720008,
+            "p_two_sided": 0.8888992432168331,
+            "weight": 10.980392156862745
+          },
+          "0.0 | True": {
+            "exposed": {
+              "n": 5,
+              "renewals": 2,
+              "renewal_rate": 0.4,
+              "wilson_ci95": [
+                0.11762077423264794,
+                0.769275718723987
+              ]
+            },
+            "unexposed": {
+              "n": 17,
+              "renewals": 13,
+              "renewal_rate": 0.7647058823529411,
+              "wilson_ci95": [
+                0.5273820188043501,
+                0.9044495567791988
+              ]
+            },
+            "risk_difference_pp": -36.47058823529411,
+            "newcombe_ci95_pp": [
+              -67.97714655052765,
+              7.425558822135364
+            ],
+            "z_pooled": -1.539107384368045,
+            "p_two_sided": 0.123778082598232,
+            "weight": 3.8636363636363638
+          },
+          "1.0 | False": {
+            "exposed": {
+              "n": 114,
+              "renewals": 91,
+              "renewal_rate": 0.7982456140350878,
+              "wilson_ci95": [
+                0.7154171305476841,
+                0.8616293578487965
+              ]
+            },
+            "unexposed": {
+              "n": 70,
+              "renewals": 45,
+              "renewal_rate": 0.6428571428571429,
+              "wilson_ci95": [
+                0.5258839463134151,
+                0.7449666072836516
+              ]
+            },
+            "risk_difference_pp": 15.538847117794486,
+            "newcombe_ci95_pp": [
+              2.3908813427053395,
+              28.8430673841233
+            ],
+            "z_pooled": 2.3304461824525324,
+            "p_two_sided": 0.01978258130466103,
+            "weight": 43.369565217391305
+          },
+          "1.0 | True": {
+            "exposed": {
+              "n": 59,
+              "renewals": 41,
+              "renewal_rate": 0.6949152542372882,
+              "wilson_ci95": [
+                0.5685367346805482,
+                0.7974636801988394
+              ]
+            },
+            "unexposed": {
+              "n": 39,
+              "renewals": 18,
+              "renewal_rate": 0.46153846153846156,
+              "wilson_ci95": [
+                0.31566885606727857,
+                0.6143055172948424
+              ]
+            },
+            "risk_difference_pp": 23.33767926988266,
+            "newcombe_ci95_pp": [
+              3.511105302142678,
+              41.16858543516499
+            ],
+            "z_pooled": 2.310312377644704,
+            "p_two_sided": 0.02087086615687097,
+            "weight": 23.479591836734695
+          }
+        },
+        "overlap_n": 355,
+        "overlap_weighted_difference_pp": 13.015970303273237
+      }
+    },
+    "day_7": {
+      "bank": {
+        "strata": {
+          "0.0": {
+            "exposed": {
+              "n": 4,
+              "renewals": 0,
+              "renewal_rate": 0.0,
+              "wilson_ci95": [
+                0.0,
+                0.4898908364545972
+              ]
+            },
+            "unexposed": {
+              "n": 69,
+              "renewals": 57,
+              "renewal_rate": 0.8260869565217391,
+              "wilson_ci95": [
+                0.7201637386871083,
+                0.8976163103200319
+              ]
+            },
+            "risk_difference_pp": -82.6086956521739,
+            "newcombe_ci95_pp": [
+              -89.76163103200318,
+              -32.48756640326058
+            ],
+            "z_pooled": -3.8827937051202883,
+            "p_two_sided": 0.00010326317211456132,
+            "weight": 3.780821917808219
+          },
+          "1.0": {
+            "exposed": {
+              "n": 54,
+              "renewals": 39,
+              "renewal_rate": 0.7222222222222222,
+              "wilson_ci95": [
+                0.5910955707120475,
+                0.8238317234697763
+              ]
+            },
+            "unexposed": {
+              "n": 228,
+              "renewals": 156,
+              "renewal_rate": 0.6842105263157895,
+              "wilson_ci95": [
+                0.6212467276613176,
+                0.7410698330922338
+              ]
+            },
+            "risk_difference_pp": 3.801169590643272,
+            "newcombe_ci95_pp": [
+              -10.49119882868059,
+              15.754801124523496
+            ],
+            "z_pooled": 0.5437874393449634,
+            "p_two_sided": 0.5865877533226491,
+            "weight": 43.659574468085104
+          }
+        },
+        "overlap_n": 355,
+        "overlap_weighted_difference_pp": -3.0853730462990296
+      },
+      "trial_activity": {
+        "strata": {
+          "False": {
+            "exposed": {
+              "n": 37,
+              "renewals": 26,
+              "renewal_rate": 0.7027027027027027,
+              "wilson_ci95": [
+                0.5421686408886435,
+                0.8251052135016799
+              ]
+            },
+            "unexposed": {
+              "n": 198,
+              "renewals": 152,
+              "renewal_rate": 0.7676767676767676,
+              "wilson_ci95": [
+                0.7040989530017061,
+                0.8210657015708962
+              ]
+            },
+            "risk_difference_pp": -6.497406497406488,
+            "newcombe_ci95_pp": [
+              -23.41531513437218,
+              7.295531249408069
+            ],
+            "z_pooled": -0.8463694865171837,
+            "p_two_sided": 0.397346655174471,
+            "weight": 31.174468085106383
+          },
+          "True": {
+            "exposed": {
+              "n": 21,
+              "renewals": 13,
+              "renewal_rate": 0.6190476190476191,
+              "wilson_ci95": [
+                0.4087865377511576,
+                0.7924898863143551
+              ]
+            },
+            "unexposed": {
+              "n": 99,
+              "renewals": 61,
+              "renewal_rate": 0.6161616161616161,
+              "wilson_ci95": [
+                0.5177316737140929,
+                0.7059135396438865
+              ]
+            },
+            "risk_difference_pp": 0.28860028860029363,
+            "newcombe_ci95_pp": [
+              -22.572967915861206,
+              20.231186290633392
+            ],
+            "z_pooled": 0.024706990772736973,
+            "p_two_sided": 0.9802886789536024,
+            "weight": 17.325
+          }
+        },
+        "overlap_n": 355,
+        "overlap_weighted_difference_pp": -4.073306353436639
+      },
+      "goals": {
+        "strata": {
+          "budgeting": {
+            "exposed": {
+              "n": 20,
+              "renewals": 12,
+              "renewal_rate": 0.6,
+              "wilson_ci95": [
+                0.38658150076225317,
+                0.7811934676271829
+              ]
+            },
+            "unexposed": {
+              "n": 76,
+              "renewals": 51,
+              "renewal_rate": 0.6710526315789473,
+              "wilson_ci95": [
+                0.5594380888358765,
+                0.7662072636418396
+              ]
+            },
+            "risk_difference_pp": -7.105263157894736,
+            "newcombe_ci95_pp": [
+              -30.472304010325434,
+              14.17592075243031
+            ],
+            "z_pooled": -0.5952649800262566,
+            "p_two_sided": 0.55166636085231,
+            "weight": 15.833333333333334
+          },
+          "expense_tracking": {
+            "exposed": {
+              "n": 15,
+              "renewals": 12,
+              "renewal_rate": 0.8,
+              "wilson_ci95": [
+                0.5481455128483065,
+                0.9295245065301844
+              ]
+            },
+            "unexposed": {
+              "n": 74,
+              "renewals": 55,
+              "renewal_rate": 0.7432432432432432,
+              "wilson_ci95": [
+                0.6334555586947143,
+                0.8290229270043411
+              ]
+            },
+            "risk_difference_pp": 5.675675675675684,
+            "newcombe_ci95_pp": [
+              -20.930495947576794,
+              22.65505536705872
+            ],
+            "z_pooled": 0.4646493368095066,
+            "p_two_sided": 0.6421825949106418,
+            "weight": 12.47191011235955
+          },
+          "saving": {
+            "exposed": {
+              "n": 10,
+              "renewals": 7,
+              "renewal_rate": 0.7,
+              "wilson_ci95": [
+                0.39677814746114537,
+                0.8922087325936989
+              ]
+            },
+            "unexposed": {
+              "n": 75,
+              "renewals": 55,
+              "renewal_rate": 0.7333333333333333,
+              "wilson_ci95": [
+                0.6236920098227623,
+                0.8202368636852615
+              ]
+            },
+            "risk_difference_pp": -3.3333333333333326,
+            "newcombe_ci95_pp": [
+              -34.87627476952843,
+              18.79479733928015
+            ],
+            "z_pooled": -0.22287383039070502,
+            "p_two_sided": 0.8236337044513988,
+            "weight": 8.823529411764707
+          },
+          "subscriptions": {
+            "exposed": {
+              "n": 13,
+              "renewals": 8,
+              "renewal_rate": 0.6153846153846154,
+              "wilson_ci95": [
+                0.355228915126657,
+                0.8229029220223743
+              ]
+            },
+            "unexposed": {
+              "n": 72,
+              "renewals": 52,
+              "renewal_rate": 0.7222222222222222,
+              "wilson_ci95": [
+                0.6095356707476457,
+                0.8123971414317063
+              ]
+            },
+            "risk_difference_pp": -10.68376068376068,
+            "newcombe_ci95_pp": [
+              -38.21783129294335,
+              12.930240771527512
+            ],
+            "z_pooled": -0.7780829682065434,
+            "p_two_sided": 0.43652010272622527,
+            "weight": 11.011764705882353
+          }
+        },
+        "overlap_n": 355,
+        "overlap_weighted_difference_pp": -3.9212754204729356
+      },
+      "signup_fortnight": {
+        "strata": {
+          "1": {
+            "exposed": {
+              "n": 29,
+              "renewals": 16,
+              "renewal_rate": 0.5517241379310345,
+              "wilson_ci95": [
+                0.37547963210970925,
+                0.715868319769628
+              ]
+            },
+            "unexposed": {
+              "n": 103,
+              "renewals": 79,
+              "renewal_rate": 0.7669902912621359,
+              "wilson_ci95": [
+                0.6766575236750112,
+                0.8381239161058078
+              ]
+            },
+            "risk_difference_pp": -21.526615333110144,
+            "newcombe_ci95_pp": [
+              -40.5324350774946,
+              -2.790734961104474
+            ],
+            "z_pooled": -2.279909785226412,
+            "p_two_sided": 0.0226130395907296,
+            "weight": 22.62878787878788
+          },
+          "2": {
+            "exposed": {
+              "n": 14,
+              "renewals": 9,
+              "renewal_rate": 0.6428571428571429,
+              "wilson_ci95": [
+                0.3876442310390741,
+                0.8365526824644588
+              ]
+            },
+            "unexposed": {
+              "n": 100,
+              "renewals": 68,
+              "renewal_rate": 0.68,
+              "wilson_ci95": [
+                0.5833738138954762,
+                0.7633085267500092
+              ]
+            },
+            "risk_difference_pp": -3.7142857142857144,
+            "newcombe_ci95_pp": [
+              -30.56087599832632,
+              17.93163350964085
+            ],
+            "z_pooled": -0.2780004678798275,
+            "p_two_sided": 0.7810119995892724,
+            "weight": 12.280701754385966
+          },
+          "3": {
+            "exposed": {
+              "n": 15,
+              "renewals": 14,
+              "renewal_rate": 0.9333333333333333,
+              "wilson_ci95": [
+                0.7018347012621997,
+                0.9881331045067314
+              ]
+            },
+            "unexposed": {
+              "n": 94,
+              "renewals": 66,
+              "renewal_rate": 0.7021276595744681,
+              "wilson_ci95": [
+                0.6032278520902814,
+                0.7851555638769665
+              ]
+            },
+            "risk_difference_pp": 23.120567375886523,
+            "newcombe_ci95_pp": [
+              -1.4731817371850586,
+              34.42728522018864
+            ],
+            "z_pooled": 1.88181662177658,
+            "p_two_sided": 0.05986091818248977,
+            "weight": 12.935779816513762
+          }
+        },
+        "overlap_n": 355,
+        "overlap_weighted_difference_pp": -4.883506375636424
+      },
+      "trial_known_quality_signal": {
+        "strata": {
+          "False": {
+            "exposed": {
+              "n": 54,
+              "renewals": 37,
+              "renewal_rate": 0.6851851851851852,
+              "wilson_ci95": [
+                0.5525655517520491,
+                0.7932071933994709
+              ]
+            },
+            "unexposed": {
+              "n": 275,
+              "renewals": 202,
+              "renewal_rate": 0.7345454545454545,
+              "wilson_ci95": [
+                0.6793844939476262,
+                0.7832439851371572
+              ]
+            },
+            "risk_difference_pp": -4.936026936026927,
+            "newcombe_ci95_pp": [
+              -19.063841364922286,
+              7.193064469648255
+            ],
+            "z_pooled": -0.7439067366459746,
+            "p_two_sided": 0.4569328995560952,
+            "weight": 45.13677811550152
+          },
+          "True": {
+            "exposed": {
+              "n": 4,
+              "renewals": 2,
+              "renewal_rate": 0.5,
+              "wilson_ci95": [
+                0.15003898915214958,
+                0.8499610108478504
+              ]
+            },
+            "unexposed": {
+              "n": 22,
+              "renewals": 11,
+              "renewal_rate": 0.5,
+              "wilson_ci95": [
+                0.30722106273725025,
+                0.6927789372627497
+              ]
+            },
+            "risk_difference_pp": 0.0,
+            "newcombe_ci95_pp": [
+              -39.95452762401334,
+              39.95452762401333
+            ],
+            "z_pooled": 0.0,
+            "p_two_sided": 1.0,
+            "weight": 3.3846153846153846
+          }
+        },
+        "overlap_n": 355,
+        "overlap_weighted_difference_pp": -4.591713809354
+      },
+      "trial_sync_failed": {
+        "strata": {
+          "False": {
+            "exposed": {
+              "n": 58,
+              "renewals": 39,
+              "renewal_rate": 0.6724137931034483,
+              "wilson_ci95": [
+                0.544240546784708,
+                0.7791670891507392
+              ]
+            },
+            "unexposed": {
+              "n": 297,
+              "renewals": 213,
+              "renewal_rate": 0.7171717171717171,
+              "wilson_ci95": [
+                0.6634308267300525,
+                0.7653664557511691
+              ]
+            },
+            "risk_difference_pp": -4.4757924068268835,
+            "newcombe_ci95_pp": [
+              -18.169263076684906,
+              7.475922751435353
+            ],
+            "z_pooled": -0.6870011284092367,
+            "p_two_sided": 0.49208201734298085,
+            "weight": 48.52394366197183
+          }
+        },
+        "overlap_n": 355,
+        "overlap_weighted_difference_pp": -4.4757924068268835
+      },
+      "bank_and_trial_activity": {
+        "strata": {
+          "0.0 | False": {
+            "exposed": {
+              "n": 2,
+              "renewals": 0,
+              "renewal_rate": 0.0,
+              "wilson_ci95": [
+                0.0,
+                0.6576197724933468
+              ]
+            },
+            "unexposed": {
+              "n": 49,
+              "renewals": 42,
+              "renewal_rate": 0.8571428571428571,
+              "wilson_ci95": [
+                0.733322937760856,
+                0.9290357627959324
+              ]
+            },
+            "risk_difference_pp": -85.71428571428571,
+            "newcombe_ci95_pp": [
+              -92.90357627959324,
+              -18.796788928320495
+            ],
+            "z_pooled": -3.1167748898959178,
+            "p_two_sided": 0.00182841129392492,
+            "weight": 1.9215686274509804
+          },
+          "0.0 | True": {
+            "exposed": {
+              "n": 2,
+              "renewals": 0,
+              "renewal_rate": 0.0,
+              "wilson_ci95": [
+                0.0,
+                0.6576197724933468
+              ]
+            },
+            "unexposed": {
+              "n": 20,
+              "renewals": 15,
+              "renewal_rate": 0.75,
+              "wilson_ci95": [
+                0.531299122381256,
+                0.8881382985923343
+              ]
+            },
+            "risk_difference_pp": -75.0,
+            "newcombe_ci95_pp": [
+              -88.81382985923342,
+              -5.696764935148224
+            ],
+            "z_pooled": -2.1712405933672376,
+            "p_two_sided": 0.029912990320775944,
+            "weight": 1.8181818181818181
+          },
+          "1.0 | False": {
+            "exposed": {
+              "n": 35,
+              "renewals": 26,
+              "renewal_rate": 0.7428571428571429,
+              "wilson_ci95": [
+                0.5793069315616083,
+                0.8583697293093956
+              ]
+            },
+            "unexposed": {
+              "n": 149,
+              "renewals": 110,
+              "renewal_rate": 0.738255033557047,
+              "wilson_ci95": [
+                0.662320116212812,
+                0.8022135289632238
+              ]
+            },
+            "risk_difference_pp": 0.4602109300095858,
+            "newcombe_ci95_pp": [
+              -17.10092819859934,
+              14.283838999718698
+            ],
+            "z_pooled": 0.05579598180298424,
+            "p_two_sided": 0.9555043360159521,
+            "weight": 28.342391304347824
+          },
+          "1.0 | True": {
+            "exposed": {
+              "n": 19,
+              "renewals": 13,
+              "renewal_rate": 0.6842105263157895,
+              "wilson_ci95": [
+                0.4601040767532747,
+                0.8463562091220771
+              ]
+            },
+            "unexposed": {
+              "n": 79,
+              "renewals": 46,
+              "renewal_rate": 0.5822784810126582,
+              "wilson_ci95": [
+                0.47219253771133196,
+                0.684733718598782
+              ]
+            },
+            "risk_difference_pp": 10.193204530313126,
+            "newcombe_ci95_pp": [
+              -14.448381547767369,
+              29.79170890316262
+            ],
+            "z_pooled": 0.8149966304991497,
+            "p_two_sided": 0.41507423881351413,
+            "weight": 15.316326530612244
+          }
+        },
+        "overlap_n": 355,
+        "overlap_weighted_difference_pp": -2.782866119117262
+      }
+    }
+  },
+  "power": {
+    "baseline_rate": 0.7098591549295775,
+    "total_n_by_power_and_mde_pp": {
+      "0.8": {
+        "2": 15826,
+        "3": 6956,
+        "4": 3868,
+        "5": 2446,
+        "6": 1678,
+        "7": 1216,
+        "8": 918
+      },
+      "0.9": {
+        "2": 21186,
+        "3": 9310,
+        "4": 5176,
+        "5": 3272,
+        "6": 2244,
+        "7": 1626,
+        "8": 1228
+      }
+    },
+    "minimum_detectable_pp_at_available_n_80_percent": 12.45048368125594,
+    "available_n": 355
+  }
+}

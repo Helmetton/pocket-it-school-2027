@@ -1,0 +1,99 @@
+{
+  "n_insights": 342,
+  "n_users": 194,
+  "flags": {
+    "mismatch_visible": 14,
+    "mismatch_both_day_conventions": 14,
+    "mismatch_clean_export": 48,
+    "has_same_day_ambiguity": 62,
+    "sync_alert_in_window": 33,
+    "late_import_known_at_export": 27,
+    "pre_signup_window": 64,
+    "visible_changes_without_conflicting_updates": 0,
+    "clean_changes_without_conflicting_updates": 1
+  },
+  "users_by_flag": {
+    "mismatch_visible": 14,
+    "mismatch_both_day_conventions": 14,
+    "mismatch_clean_export": 42,
+    "has_same_day_ambiguity": 51,
+    "sync_alert_in_window": 20,
+    "late_import_known_at_export": 19,
+    "pre_signup_window": 51,
+    "visible_changes_without_conflicting_updates": 0,
+    "clean_changes_without_conflicting_updates": 1
+  },
+  "visible_duplicate_insights": 10,
+  "visible_vs_clean_export_differ": 34,
+  "by_feedback": {
+    "None": {
+      "n": 223,
+      "mismatch_visible": 7,
+      "mismatch_both_day_conventions": 7,
+      "mismatch_clean_export": 25,
+      "has_same_day_ambiguity": 39,
+      "sync_alert_in_window": 17,
+      "late_import_known_at_export": 13,
+      "pre_signup_window": 41,
+      "visible_changes_without_conflicting_updates": 0,
+      "clean_changes_without_conflicting_updates": 1
+    },
+    "thumbs_up": {
+      "n": 81,
+      "mismatch_visible": 1,
+      "mismatch_both_day_conventions": 1,
+      "mismatch_clean_export": 2,
+      "has_same_day_ambiguity": 18,
+      "sync_alert_in_window": 6,
+      "late_import_known_at_export": 3,
+      "pre_signup_window": 16,
+      "visible_changes_without_conflicting_updates": 0,
+      "clean_changes_without_conflicting_updates": 0
+    },
+    "thumbs_down": {
+      "n": 38,
+      "mismatch_visible": 6,
+      "mismatch_both_day_conventions": 6,
+      "mismatch_clean_export": 21,
+      "has_same_day_ambiguity": 5,
+      "sync_alert_in_window": 10,
+      "late_import_known_at_export": 11,
+      "pre_signup_window": 7,
+      "visible_changes_without_conflicting_updates": 0,
+      "clean_changes_without_conflicting_updates": 0
+    }
+  },
+  "by_type": {
+    "category_spike": {
+      "n": 89,
+      "mismatch_visible": 5,
+      "mismatch_both_day_conventions": 5,
+      "mismatch_clean_export": 15
+    },
+    "spending_summary": {
+      "n": 114,
+      "mismatch_visible": 3,
+      "mismatch_both_day_conventions": 3,
+      "mismatch_clean_export": 16
+    },
+    "saving_goal": {
+      "n": 67,
+      "mismatch_visible": 3,
+      "mismatch_both_day_conventions": 3,
+      "mismatch_clean_export": 9
+    },
+    "budget_tip": {
+      "n": 72,
+      "mismatch_visible": 3,
+      "mismatch_both_day_conventions": 3,
+      "mismatch_clean_export": 8
+    }
+  },
+  "visible_comparison_by_sync_and_late": {
+    "sync=True, late=True, mismatch=False": 23,
+    "sync=False, late=False, mismatch=False": 291,
+    "sync=False, late=False, mismatch=True": 14,
+    "sync=True, late=False, mismatch=False": 10,
+    "sync=False, late=True, mismatch=False": 4
+  }
+}

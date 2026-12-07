@@ -1,0 +1,13 @@
+{
+  "approach": "First two historical open events per paid user with bank; date-available replay with observed alerts.",
+  "eligible_paying_users_seen_opening": 173,
+  "projected_candidate_requests": 256,
+  "requests_passing_rules": 165,
+  "passing_share": 0.64453125,
+  "flags_can_overlap": {
+    "sync_gap": 26,
+    "partial_history": 58,
+    "possible_duplicate": 8,
+    "no_records": 5
+  }
+}
