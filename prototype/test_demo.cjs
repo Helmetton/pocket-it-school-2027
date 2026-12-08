@@ -24,6 +24,12 @@ for (const { id, expected, inputs } of checks) {
   result.push({ id, inputs, expected, actual, result: "pass" });
 }
 assert.deepEqual(runInsight(cases.I0013).health.duplicateGroups, [["E00148", "E00150"]]);
+const differentCategory = { ...cases.I0013, category: "Other category" };
+const differentCategoryHealth = runInsight(differentCategory).health;
+assert.deepEqual(differentCategoryHealth.transactionDuplicateGroups, [["E00148", "E00150"]]);
+assert.deepEqual(differentCategoryHealth.duplicateGroups, []);
+const sharedHealth = runInsight(cases.I0013).health;
+assert.equal(runInsight(cases.I0013, () => assert.fail("Duplicate is blocked before Lite"), 2, sharedHealth).health, sharedHealth);
 assert.deepEqual(runInsight(cases.I0005).health.ledger.map(row => row.id), ["E00075", "E00076"]);
 assert.equal(runInsight(cases.I0077).health.ledger.find(row => row.id === "E01067").correction, "E01072");
 assert.equal(cases.I0004.historicalClaimCents - runInsight(cases.I0004).amountCents, 957);

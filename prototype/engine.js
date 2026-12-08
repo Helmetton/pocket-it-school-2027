@@ -8,9 +8,9 @@ const ACTIONS = {
 };
 
 const BLOCKED_COPY = {
-  sync_gap: ["Імпорт може бути неповним.", "Перевірте стан підключення банку й оновіть дані."],
+  sync_gap: ["Деякі операції з банку могли ще не надійти.", "Перегляньте статус оновлення в списку операцій."],
   sync_unknown: ["Статус оновлення невідомий.", "Відкрийте налаштування підключення банку."],
-  possible_duplicate: ["Є схожі операції, що можуть дублюватися.", "Звірте їх із банком і підтвердьте, які належать до цього періоду."],
+  possible_duplicate: ["Дві або більше операцій схожі між собою.", "Відкрийте позначені операції та звірте їх із банківською випискою."],
   partial_history: ["Pocket має історію лише за частину цього періоду.", "Дочекайтеся повнішої історії або перегляньте записи окремо."],
   no_records: ["Для цього підсумку бракує доступних записів.", "Перегляньте операції або змініть категорію."],
 };
@@ -61,9 +61,10 @@ function inspectSnapshot(snapshot) {
     fingerprints.get(key).push(row);
   }
   const scopedIds = new Set(scoped.map(row => row.id));
-  const duplicateGroups = [...fingerprints.values()]
-    .filter(rows => rows.length > 1 && rows.some(row => scopedIds.has(row.id)))
+  const transactionDuplicateGroups = [...fingerprints.values()]
+    .filter(rows => rows.length > 1)
     .map(rows => rows.map(row => row.id));
+  const duplicateGroups = transactionDuplicateGroups.filter(ids => ids.some(id => scopedIds.has(id)));
   const alerts = snapshot.syncAlerts.filter(row => start <= row.date && row.date <= snapshot.asOf);
   const flags = new Set();
   if (snapshot.syncStatus === "stale" || (snapshot.syncStatus === "case_replay" && alerts.length)) flags.add("sync_gap");
@@ -74,13 +75,12 @@ function inspectSnapshot(snapshot) {
 
   const reasons = REASON_PRIORITY.filter(reason => flags.has(reason));
   return {
-    start, ledger, scoped, duplicateGroups, alerts, reasons,
+    start, ledger, scoped, transactionDuplicateGroups, duplicateGroups, alerts, reasons,
     recordedCents: scoped.reduce((sum, row) => sum + row.cents, 0),
   };
 }
 
-function runInsight(snapshot, model = simulateModel, remainingCalls = 2) {
-  const health = inspectSnapshot(snapshot);
+function runInsight(snapshot, model = simulateModel, remainingCalls = 2, health = inspectSnapshot(snapshot)) {
   if (health.reasons.length) {
     const [message, action] = BLOCKED_COPY[health.reasons[0]];
     return {

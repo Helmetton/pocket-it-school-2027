@@ -31,7 +31,12 @@
     select, button { font: inherit; padding: .58rem .7rem; min-height: 2.8rem; border-radius: .35rem; }
     select { width: 100%; color: var(--ink); background: var(--surface); border: 1px solid var(--line); }
     button { background: var(--accent); color: white; border: 1px solid var(--accent); cursor: pointer; font-weight: 650; }
-    button:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px solid #096da0; outline-offset: 3px; }
+    button:focus-visible, select:focus-visible, summary:focus-visible, h2:focus-visible { outline: 3px solid #096da0; outline-offset: 3px; }
+    .view-nav { display: flex; flex-wrap: wrap; gap: .5rem; margin-block-end: 1rem; }
+    .view-nav button[aria-pressed="false"] { background: var(--surface); color: var(--accent); }
+    .flagged { background: #fff3e2; }
+    .warning { color: var(--warn); font-weight: 650; }
+    .result button, #ledger-view > button { justify-self: start; }
     .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .85rem; }
     .panel { min-width: 0; display: grid; align-content: start; gap: .8rem; padding: 1rem; background: var(--surface); border: 1px solid var(--line); border-radius: .45rem; }
     .result { background: var(--note); }
@@ -69,25 +74,40 @@
   <main>
     <header>
       <h1>Перевірений AI Insight</h1>
-      <p>Відтворення записів кейсу Pocket. Суму рахує код, вибір дії моделлю імітується локально.</p>
+      <p>У списку операцій Pocket позначає можливі дублікати. В Insights пояснює, чи можна показати підсумок витрат і що перевірити. Вибір підказки Lite імітується локально.</p>
     </header>
     <section id="static-results" class="panel" aria-labelledby="static-title">
       <h2 id="static-title">Результати тестів Pocket</h2>
       <p class="meta">Цей перегляд доступний без запуску інтерактивного режиму.</p>
       <ul>
-        <li><strong>I0002.</strong> Три доступні записи дають $71,55. Картка показує суму й дію для цілі заощаджень.</li>
-        <li><strong>I0005.</strong> Є сигнали збою банку. Суму приховано, запропоновано перевірити підключення.</li>
-        <li><strong>I0013.</strong> Виявлено можливий дубль. Суму приховано, обидва записи доступні для перевірки.</li>
-        <li><strong>I0077.</strong> Виправлення категорії застосовано один раз. Результат $113,61.</li>
-        <li><strong>I0004.</strong> Сума за доступним рахунком $31,90. Історична картка показувала $41,47.</li>
+        <li><strong>Звичайний підсумок.</strong> Три доступні записи дають $71,55. Insights показує суму й пораду щодо заощаджень.</li>
+        <li><strong>Збій імпорту.</strong> Список показує попередження, а Insights приховує суму й веде до списку.</li>
+        <li><strong>Можливий дубль.</strong> Обидва записи позначено у списку операцій. Insights приховує підсумок і пропонує звірити ці записи з випискою.</li>
+        <li><strong>Виправлена категорія.</strong> Результат $113,61 з урахуванням виправлення.</li>
+        <li><strong>Розбіжність з історичним підсумком.</strong> Сума за доступними записами $31,90. Попередній інсайт показував $41,47.</li>
       </ul>
     </section>
     <div id="interactive" hidden>
     <div class="selector">
-      <label for="case-id">Запис Pocket<select id="case-id"></select></label>
-      <button type="button" id="run">Перевірити інсайт</button>
+      <label for="case-id">Сценарій<select id="case-id"></select></label>
     </div>
     <p id="run-status" class="meta" role="status"></p>
+    <nav class="view-nav" aria-label="Екрани Pocket">
+      <button type="button" id="show-ledger" aria-controls="ledger-view" aria-pressed="true">Операції</button>
+      <button type="button" id="run" aria-controls="insight-view" aria-pressed="false">Відкрити Insights</button>
+    </nav>
+    <section class="panel" id="ledger-view" aria-labelledby="ledger-title">
+      <h2 id="ledger-title" tabindex="-1">Список операцій</h2>
+      <p id="ledger-status"></p>
+      <p id="ledger-warning" class="warning" hidden></p>
+      <div class="table-frame">
+        <table>
+          <thead><tr><th scope="col">Операція</th><th scope="col">Дата</th><th scope="col">Категорія</th><th scope="col" class="numeric">Сума</th><th scope="col">Примітка</th></tr></thead>
+          <tbody id="ledger"></tbody>
+        </table>
+      </div>
+    </section>
+    <section id="insight-view" aria-label="Insights" hidden>
     <div class="grid">
       <section class="panel" aria-labelledby="input-title">
         <h2 id="input-title">Вхідні дані</h2>
@@ -99,23 +119,19 @@
         <p class="meta" id="assistant-state"></p>
       </section>
       <section class="panel result" id="result" aria-live="polite" aria-labelledby="result-title">
-        <h2 id="result-title">Картка Pocket</h2>
+        <h2 id="result-title">Підсумок витрат</h2>
         <p id="amount"></p>
         <p id="message"></p>
         <p><strong id="action"></strong></p>
+        <button type="button" id="open-records" hidden>Перейти до операцій</button>
         <p class="meta" id="disclosure"></p>
       </section>
     </div>
     <details>
-      <summary>Записи й порівняння з історичним інсайтом</summary>
+      <summary>Порівняння з історичним інсайтом</summary>
       <p id="case-evidence" class="meta"></p>
-      <div class="table-frame">
-        <table>
-          <thead><tr><th scope="col">Подія</th><th scope="col">Операція</th><th scope="col">Імпорт</th><th scope="col">Категорія після корекції</th><th scope="col" class="numeric">Сума</th></tr></thead>
-          <tbody id="ledger"></tbody>
-        </table>
-      </div>
     </details>
+    </section>
     </div>
   </main>
   <script id="case-data" type="application/json">{{CASES}}</script>

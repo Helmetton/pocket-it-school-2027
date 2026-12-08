@@ -29,17 +29,17 @@ function make(tag, value) {
 }
 
 for (const example of cases) {
-  const option = make("option", example.id + " — " + example.label);
+  const option = make("option", example.label);
   option.value = example.id;
   picker.append(option);
 }
 
-function render() {
-  const chosen = cases.find(example => example.id === picker.value);
-  const decision = runInsight(chosen);
-  const { health } = decision;
+let chosen;
+let health;
+
+function renderInsight() {
+  const decision = runInsight(chosen, undefined, undefined, health);
   const entries = [
-    ["Користувач та інсайт", chosen.user + " · " + chosen.id],
     ["Період", health.start + " – " + chosen.asOf],
     ["Категорія", categories[chosen.category] ?? chosen.category],
     ["Мета", goals[chosen.goal] ?? chosen.goal],
@@ -49,11 +49,11 @@ function render() {
   );
   const actions = [
     health.scoped.length + " доступних витрат у вибраній категорії",
-    health.alerts.length ? "Сигнали банку: " + health.alerts.map(alert => alert.id).join(", ") : "У записах вікна немає сигналу збою",
-    health.duplicateGroups.length ? "Підозра на дубль: " + health.duplicateGroups.map(pair => pair.join(" / ")).join(", ") : "Підозрілих збігів у сумі, даті й продавці немає",
+    health.alerts.length ? "Є ознака збою синхронізації" : "За цей період сигналів збою немає",
+    health.duplicateGroups.length ? "Є схожі записи за сумою, датою й продавцем" : "Підозрілих збігів за сумою, датою й продавцем немає",
   ];
   if (health.ledger.some(row => row.correction)) {
-    actions.push("Застосовано доступні корекції: " + health.ledger.filter(row => row.correction).map(row => row.correction).join(", "));
+    actions.push("Враховано відомі виправлення категорій.");
   }
   document.getElementById("checks").replaceChildren(...actions.map(value => make("li", value)));
   document.getElementById("assistant-state").textContent = modelStates[decision.modelState];
@@ -61,38 +61,74 @@ function render() {
   document.getElementById("amount").textContent = decision.amountCents === null ? "Суму приховано" : dollars(decision.amountCents);
   document.getElementById("message").textContent = decision.message;
   document.getElementById("action").textContent = decision.action;
-  document.getElementById("disclosure").textContent = decision.status === "ready"
-    ? "Це доступні записи. Кейс не містить поточного статусу синхронізації."
-    : "Після перевірки даних можна повторно відкрити інсайт.";
+  document.getElementById("disclosure").textContent = "Демо відтворює дані кейсу. Поточний стан банку тут не перевіряється.";
+  const openRecords = document.getElementById("open-records");
+  openRecords.hidden = decision.status === "ready";
+  openRecords.textContent = health.reasons[0] === "possible_duplicate"
+    ? "Відкрити позначені операції"
+    : "Перейти до операцій";
   document.getElementById("case-evidence").textContent =
     "Історична сума " + dollars(chosen.historicalClaimCents) +
-    ". Цю суму показано лише для звірки, після виконання перевірок.";
+    ". Приклад із набору даних: " + chosen.id + " · " + chosen.user + ".";
+}
+
+function renderLedger() {
+  const syncGap = health.reasons.includes("sync_gap");
+  const syncUnknown = health.reasons.includes("sync_unknown");
+  const suspectIds = new Set(health.transactionDuplicateGroups.flat());
+  const status = document.getElementById("ledger-status");
+  status.textContent = syncGap || syncUnknown
+    ? "Деякі операції можуть бути відсутні. Якщо з’єднання потребує підтвердження, відновіть його в налаштуваннях Pocket. Якщо банк підключений, дочекайтеся завершення імпорту."
+    : "Операції, доступні на дату прикладу.";
+  const warning = document.getElementById("ledger-warning");
+  warning.hidden = suspectIds.size === 0;
+  warning.textContent = "Звірте позначені операції з банківською випискою. Схожі записи можуть бути двома окремими покупками.";
   const ledger = health.ledger.map(row => {
     const tr = document.createElement("tr");
-    const fields = [row.id, row.posted, row.imported,
-      (categories[row.effectiveCategory] ?? row.effectiveCategory) + (row.correction ? " · " + row.correction : ""),
-      dollars(row.cents)];
-    const labels = ["Подія", "Операція", "Імпорт", "Категорія", "Сума"];
+    const suspect = suspectIds.has(row.id);
+    tr.classList.toggle("flagged", suspect);
+    const fields = [row.merchant || "Операція", row.posted,
+      categories[row.effectiveCategory] ?? row.effectiveCategory,
+      dollars(row.cents), suspect ? "Можливий дубль" : row.correction ? "Категорію уточнено" : "—"];
+    const labels = ["Операція", "Дата", "Категорія", "Сума", "Примітка"];
     const cells = fields.map((value, index) => {
       const cell = make("td", value);
       cell.dataset.label = labels[index];
       return cell;
     });
-    cells.at(-1).className = "numeric";
+    cells[3].className = "numeric";
+    if (suspect) cells[4].className = "warning";
     tr.append(...cells);
     return tr;
   });
   document.getElementById("ledger").replaceChildren(...ledger);
 }
 
-document.getElementById("run").addEventListener("click", () => {
-  render();
-  runStatus.textContent = "Перевірку запису " + picker.value + " виконано.";
+function showView(insights) {
+  document.getElementById("ledger-view").hidden = insights;
+  document.getElementById("insight-view").hidden = !insights;
+  document.getElementById("show-ledger").setAttribute("aria-pressed", !insights);
+  document.getElementById("run").setAttribute("aria-pressed", insights);
+  if (insights) renderInsight();
+}
+
+function loadCase() {
+  chosen = cases.find(example => example.id === picker.value);
+  health = inspectSnapshot(chosen);
+  renderLedger();
+  showView(false);
+}
+
+document.getElementById("run").addEventListener("click", () => showView(true));
+document.getElementById("show-ledger").addEventListener("click", () => showView(false));
+document.getElementById("open-records").addEventListener("click", () => {
+  showView(false);
+  document.getElementById("ledger-title").focus();
 });
 picker.addEventListener("change", () => {
-  runStatus.textContent = "Вибрано " + picker.value + ". Натисніть «Перевірити інсайт».";
+  loadCase();
+  runStatus.textContent = "Вибрано приклад «" + chosen.label + "».";
 });
-render();
-runStatus.textContent = "Виберіть запис і натисніть «Перевірити інсайт».";
+loadCase();
 document.getElementById("static-results").hidden = true;
 document.getElementById("interactive").hidden = false;
